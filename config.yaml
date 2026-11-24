@@ -1,0 +1,53 @@
+# Central settings for the whole project.
+# Every script reads this file, so changing a value here changes it everywhere.
+
+seed: 42
+
+paths:
+  raw_recipes: data/raw/RAW_recipes.csv
+  raw_interactions: data/raw/RAW_interactions.csv
+  recipes_clean: data/interim/recipes.parquet
+  cuisine_map: resources/cuisine_map.yaml
+  action_lexicon: resources/cooking_actions.yaml
+  processed_dir: data/processed
+  figures_dir: reports/figures
+
+# Develop on a small sample first; set to null to use all recipes.
+sample_size: 5000
+
+cleaning:
+  min_steps: 2            # drop recipes with fewer steps than this
+  max_minutes: 4320       # 3 days; larger cooking times are set to missing
+  min_minutes: 1          # smaller cooking times are set to missing
+
+cuisine:
+  min_recipes_per_cuisine: 200   # cuisines with fewer recipes are left out of Deliverable 3
+
+ratings:
+  min_ratings_for_analysis: 5    # only use rating_mean when a recipe has at least this many ratings
+
+analysis:
+  exclude_families: [SETUP]      # preheat / grease / line say little about technique; removed before analysis
+  min_actions: 2                 # recipes with fewer actions (after exclusion) are left out of D2-D4
+
+patterns:
+  sample_size: 50000             # PrefixSpan is pure Python; mine on a fixed random sample
+  min_support: 0.02              # a pattern must appear in >= 2% of recipes
+  min_length: 2
+  max_length: 5
+  top_k_report: 30
+
+clustering:
+  k_min: 4
+  k_max: 15
+  silhouette_sample: 10000       # silhouette is O(n^2), so it is computed on a sample
+  umap_sample: 20000
+
+cuisine_analysis:
+  bootstrap: 1000                # resamples for 95% confidence intervals
+  logodds_prior_strength: 1000   # pseudo-counts of the Dirichlet prior (Monroe et al. 2008)
+  top_k: 10                      # characteristic techniques reported per cuisine
+  seq_min_support_in: 0.05       # characteristic sequence must appear in >= 5% of the cuisine's recipes
+  seq_min_recipes: 20
+  equal_sample_size: 200         # recipes per cuisine for size-sensitive comparisons
+  seeds: [42, 43, 44, 45, 46]    # repeated equal-size samples

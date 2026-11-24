@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (large files; re-created by the scripts)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Model files
+*.bin
+*.pt
+*.model
+
+# Secrets (never commit the Kaggle key)
+kaggle.json
+
+# OS
+.DS_Store

@@ -1,0 +1,6 @@
+method,precision,recall,f1,family_f1,edit_distance,exact_match
+first_word (baseline),0.96,0.521,0.675,0.694,0.453,0.047
+spacy_dep,0.957,0.548,0.697,0.715,0.446,0.06
+"spacy_rules, lowercase",0.968,0.944,0.956,0.959,0.082,0.507
+"spacy_rules, 'You' prefix",0.969,0.943,0.956,0.959,0.083,0.507
+spacy_rules (final),0.971,0.942,0.956,0.959,0.083,0.513

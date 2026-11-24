@@ -1,0 +1,150 @@
+{"recipe_id": 455420, "actions": ["BOIL", "STIR", "SIMMER", "ADD", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 504362, "actions": ["BOIL", "MASH", "PUREE", "ADD", "CHILL", "GARNISH", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 455276, "actions": ["STEEP", "BOIL", "SIMMER", "STIR", "ADD", "COOL", "REFRIGERATE", "STRAIN", "PRESS", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 172472, "actions": ["BEAT", "ADD", "MIX", "ADD", "MIX", "BAKE", "COMBINE", "BOIL", "REST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 455309, "actions": ["COMBINE", "WHISK", "ADD", "MIX", "ADD", "REST", "HEAT", "ROLL", "CUT", "FRY", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 470834, "actions": ["PEEL", "TOP", "COAT"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 361005, "actions": ["ADD", "STIR", "SIMMER", "STIR"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 437062, "actions": ["SEED", "BLEND", "ADD", "STIR", "COOK", "SIMMER", "STIR", "COOL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 345606, "actions": ["COMBINE", "MIX", "STIR", "REFRIGERATE", "REST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 387823, "actions": ["SPREAD", "COMBINE", "SPRINKLE", "ARRANGE", "PRESS", "ROLL", "CHILL", "CUT", "BRUSH", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 283132, "actions": ["SLICE", "MIX", "SPREAD", "SPREAD", "SPRINKLE", "WRAP", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 380217, "actions": ["COMBINE", "SEASON", "ADD", "REFRIGERATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 152729, "actions": ["REST", "PREHEAT", "CUT", "DRAIN", "SPRINKLE", "COMBINE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 230927, "actions": ["TRIM", "SPREAD", "PRESS", "COOK", "COMBINE", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 32125, "actions": ["BRUSH", "PREHEAT", "MELT", "ADD", "COOK", "STIR", "ADD", "STIR", "COOK", "STIR", "REST", "WHISK", "BRUSH", "FOLD", "SPREAD", "SPRINKLE", "BAKE", "BAKE", "COOL", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 136459, "actions": ["PREHEAT", "MIX", "SPRINKLE", "BAKE", "SPRINKLE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 345038, "actions": ["SHAKE", "SERVE", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 1873, "actions": ["COMBINE", "HEAT", "ADD", "BEAT", "STIR", "SPRINKLE", "REST", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 138983, "actions": ["PREHEAT", "GREASE", "CREAM", "ADD", "STIR", "SIFT", "MIX", "BAKE", "REST", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 190252, "actions": ["COOK", "COOK", "ADD", "COOK", "DRAIN", "PEEL", "MASH", "ADD", "ADD", "STIR", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 311800, "actions": ["TOP", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 85377, "actions": ["WHISK", "MIX", "COAT", "COAT", "BAKE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 55992, "actions": ["PREHEAT", "GREASE", "SPRINKLE", "CUT", "COAT", "SPRINKLE", "SPRINKLE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 235061, "actions": ["STIR", "STIR", "BOIL", "SIMMER", "STIR", "COOL", "REFRIGERATE", "ADD", "BLEND"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 255216, "actions": ["SAUTE", "ADD", "STIR", "ADD", "STIR", "SIMMER", "BOIL", "STIR", "STIR", "SERVE", "HEAT", "WARM"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 372860, "actions": ["FREEZE", "STIR", "ADD", "DECORATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 372641, "actions": ["ADD", "SHAKE", "STRAIN"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 210587, "actions": ["ADD", "CRUSH", "SHAKE", "STRAIN", "STIR", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 452664, "actions": ["STIR_FRY", "ADD", "STIR_FRY", "ADD", "STIR", "COOK", "STIR", "MASH", "ADD", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 373083, "actions": ["CUT", "RINSE", "RINSE", "SEASON", "MARINATE", "HEAT", "ADD", "BROWN", "HEAT", "FRY", "REST", "FRY", "ADD", "ADD", "COOK", "THICKEN", "COOK", "SPRINKLE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 98766, "actions": ["DISSOLVE", "BLEND", "ADD", "COOK", "STIR"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 479945, "actions": ["HEAT", "FRY", "ADD", "STIR_FRY", "ADD", "COOK", "STIR", "STIR", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 52402, "actions": ["MIX", "REFRIGERATE", "REST", "ARRANGE", "BRUSH", "COOK", "BRUSH", "COOK", "BRUSH", "BRUSH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 36462, "actions": ["ADD", "ADD", "STIR_FRY", "ADD", "STIR_FRY", "ADD", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 500022, "actions": ["PREHEAT", "LINE", "COMBINE", "MIX", "REFRIGERATE", "ADD", "FOLD", "ROLL", "PRESS", "BRUSH", "BAKE", "REST", "COOL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 373352, "actions": ["COMBINE", "STIR", "ADD", "STIR", "SIMMER", "SIMMER", "ADD", "COOK", "STIR", "SEASON"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 292219, "actions": ["RINSE", "CUT", "BOIL", "DRAIN", "SAUTE", "ADD", "STIR", "STIR", "SEASON", "SIMMER", "STIR", "SPRINKLE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 462762, "actions": ["SAUTE", "REST", "BROWN", "DRAIN", "ADD", "SIMMER", "LAYER", "LAYER", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 289000, "actions": ["SAUTE", "ADD", "SAUTE", "ADD", "MIX", "COOL", "CUT", "FILL", "SPRINKLE", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 43597, "actions": ["RINSE", "DRAIN", "CHOP", "COOK", "ADD", "STIR", "COOL", "STIR", "REST", "BEAT", "SIFT", "ADD", "BLEND", "MELT", "COOK", "BROWN", "SPREAD", "ROLL", "ARRANGE", "REFRIGERATE", "WARM", "TOP"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 357929, "actions": ["PREHEAT", "HALVE", "SPRINKLE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 438467, "actions": ["COMBINE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 281, "actions": ["BEAT", "ADD", "ADD", "BAKE", "COOL", "TOP", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 89210, "actions": ["PREHEAT", "GREASE", "SIFT", "BLEND", "ADD", "MIX", "BAKE", "ROLL", "ROLL", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 482507, "actions": ["MELT", "ADD", "SPRINKLE", "COOK", "HEAT", "SAUTE", "ADD", "FLAMBE", "COOK", "ADD", "COOK", "ADD", "BOIL", "SIMMER", "SEASON", "ADD", "SIMMER", "SERVE", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 183896, "actions": ["MIX", "COOK", "FILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 44029, "actions": ["SOAK", "DRAIN", "BOIL", "BOIL", "SEAL", "CHILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 416399, "actions": ["HEAT", "HEAT", "WHISK", "COOK", "STIR", "WHISK", "WHISK", "SIMMER", "STIR", "STIR", "SIMMER", "SEASON", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 251778, "actions": ["BOIL", "COOK", "DRAIN", "CUT", "COMBINE", "ADD", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 188347, "actions": ["COMBINE", "ADD", "BEAT", "ADD", "MIX", "BAKE", "MELT", "STIR", "STIR", "BOIL", "ADD", "REST", "SPREAD", "BAKE", "FILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 304572, "actions": ["COMBINE", "MIX", "SHAPE", "GRILL", "PAN_FRY", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 244559, "actions": ["COOK", "BREAK"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 503116, "actions": ["HEAT", "MIX", "HALVE", "ARRANGE", "BROIL", "SPRINKLE", "BROIL", "WHISK", "SPRINKLE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 49313, "actions": ["BROWN", "STIR", "SPRINKLE", "BOIL", "SIMMER", "ADD", "TOP", "COMBINE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 454660, "actions": ["COMBINE", "BLEND", "ADD", "ADD", "STIR", "REFRIGERATE", "COMBINE", "TOSS", "REFRIGERATE", "SERVE", "LAYER", "TOP", "DRIZZLE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 485005, "actions": ["ADD", "ADD", "COOK", "ADD", "COOK", "ADD", "STEAM"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 200339, "actions": ["COOK", "MELT", "ADD", "STIR", "ADD", "STIR", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 145020, "actions": ["PREHEAT", "CUT", "PEEL", "SEED", "HEAT", "ADD", "COOK", "STIR", "ADD", "COOK", "ADD", "TOSS", "ROAST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 57821, "actions": ["PEEL", "TRIM", "HEAT", "ADD", "SAUTE", "ADD", "BOIL", "SIMMER", "ADD", "COOK", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 24752, "actions": ["MIX", "ADD", "SHAPE", "HEAT", "FRY", "DRAIN", "COOL", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 264122, "actions": ["BLEND", "REFRIGERATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 203288, "actions": ["MIX"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 237164, "actions": ["PREHEAT", "GREASE", "REST", "COMBINE", "REST", "PEEL", "TRIM", "SLICE", "COAT", "BAKE", "ADD", "BAKE", "SLICE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 330888, "actions": ["COOK", "DRAIN", "CRUMBLE", "MIX", "COOK", "STIR", "ADD", "ADD", "MIX", "PLATE", "TOP"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 394126, "actions": ["SAUTE", "DRAIN", "ADD", "MIX", "SPRINKLE", "MIX", "ADD", "SIMMER", "ADD", "ADD", "COOK", "DRAIN", "ADD", "LAYER", "TOP", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 285566, "actions": ["TOP"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 187840, "actions": ["BLANCH", "RINSE", "DRAIN", "PAT_DRY", "WHISK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 29968, "actions": ["BOIL", "SAUTE", "DRAIN", "ADD", "STIR", "FRY", "ADD", "TOSS", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 119375, "actions": ["PEEL", "CUT", "BOIL", "MASH", "MINCE", "SAUTE", "ADD", "SEASON", "STIR", "SHAPE", "COAT", "COAT", "COAT", "FRY"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 457845, "actions": ["COOK", "DRAIN", "REST", "BOIL", "ADD", "COOK", "ADD", "COOK", "ADD", "COOK", "ADD", "WHISK", "STIR", "ADD", "STIR", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 453830, "actions": ["MIX", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 135390, "actions": ["CHOP", "MIX", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 392940, "actions": ["COOK", "BEAT", "ADD", "BEAT", "DRAIN", "ADD", "MIX", "SPRINKLE", "BAKE", "REST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 252543, "actions": ["PREHEAT", "SEAL", "BAKE", "SLICE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 201068, "actions": ["PREHEAT", "PEEL", "SOAK", "GRATE", "GRATE", "SQUEEZE", "ADD", "MIX", "HEAT", "ADD", "STIR", "PRESS", "FRY", "BROWN", "SERVE", "WARM"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 245716, "actions": ["ADD", "TOSS", "REST", "GRILL", "BRUSH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 137030, "actions": ["BOIL", "DRAIN", "STIR", "SIMMER", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 14156, "actions": ["TRIM", "RINSE", "SCORE", "CUT", "SPRINKLE", "REST", "MIX", "COAT", "BROIL", "BRUSH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 105872, "actions": ["JULIENNE", "MIX", "WHISK", "ADD", "SEASON", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 368924, "actions": ["ADD", "COOK", "STIR", "ADD", "COOK", "STIR", "ADD", "BOIL", "ADD", "ADD", "COOK", "ADD", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 41920, "actions": ["CORE", "CHOP", "SEED", "MIX", "SHAPE", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 77949, "actions": ["MASH", "ADD", "COMBINE", "REFRIGERATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 405929, "actions": ["SKIM", "COOK", "BLEND", "DRAIN", "RINSE", "ADD", "SEASON", "BOIL", "GARNISH", "ADD"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 171864, "actions": ["COMBINE", "PUREE", "MELT", "SAUTE", "STIR", "ADD", "COOK", "SEASON", "GRILL", "SPRINKLE", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 65118, "actions": ["COMBINE", "MARINATE", "COOK", "DRAIN", "CRUMBLE", "REST", "DRAIN", "BROWN", "DRAIN", "ADD", "COOK", "STIR", "SEASON"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 464092, "actions": ["MIX", "BAKE", "FRY"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 401192, "actions": ["CHOP", "ADD", "MIX", "EMULSIFY"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 68933, "actions": ["DRAIN", "DRAIN", "BLEND", "SPREAD", "DRIZZLE", "SPRINKLE", "CUT", "TOAST", "ARRANGE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 263951, "actions": ["HEAT", "COOK", "STIR", "ADD", "COOK", "STIR", "ADD", "COOK", "ADD", "COOK", "STIR", "WARM"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 465718, "actions": ["DRIZZLE", "SPRINKLE", "TOSS", "ROAST", "REST", "PUREE", "ADD", "PUREE", "REST", "DRIZZLE", "BAKE", "SPRINKLE", "DRAIN", "RINSE", "PRESS", "COMBINE", "SEASON"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 367985, "actions": ["PREHEAT", "HEAT", "ADD", "COOK", "ADD", "COOK", "ADD", "SIMMER", "STIR", "REDUCE", "SEASON", "DRIZZLE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 500440, "actions": ["HEAT", "ADD", "COOK", "ADD", "COOK", "ADD", "COOK", "ADD", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 252546, "actions": ["COMBINE", "BOIL", "STIR", "ADD", "REST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 320875, "actions": ["HEAT", "ADD", "COOK", "ADD", "STIR", "ADD", "ADD", "SEASON", "SPRINKLE", "STIR", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 77530, "actions": ["MIX", "COAT", "REST", "HEAT", "FRY", "ADD", "ADD", "STIR_FRY", "ADD", "BOIL", "SIMMER", "ADD", "ADD", "REST", "BOIL", "STIR"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 496591, "actions": ["MIX", "SHAPE", "FRY"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 163971, "actions": ["ADD", "SHAKE", "ADD", "STRAIN"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 84362, "actions": ["ADD", "CHOP", "SPRINKLE", "COOK", "SQUEEZE", "SPREAD"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 332947, "actions": ["PREHEAT", "GREASE", "BLEND", "BRUSH", "STIR", "PRESS", "ARRANGE", "MIX", "DRIZZLE", "BAKE", "SEASON"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 196596, "actions": ["REST", "REST", "DRAIN", "STIR", "ADD", "TOSS", "WHISK", "WHISK", "SEASON", "TOSS", "REFRIGERATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 63615, "actions": ["MIX"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 198726, "actions": ["PAT_DRY", "MARINATE", "HEAT", "STIR_FRY", "ADD", "SAUTE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 198746, "actions": ["HEAT", "SAUTE", "ADD", "COOK", "ADD", "COOK", "STIR", "BOIL", "SIMMER", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 167684, "actions": ["PREHEAT", "MIX", "REFRIGERATE", "BAKE", "BAKE", "GRILL", "PLATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 17090, "actions": ["MIX", "BRUSH", "DRAIN", "MIX", "BOIL", "PLATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 457938, "actions": ["SPREAD", "FILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 121350, "actions": ["CREAM", "MIX", "MIX", "SPRINKLE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 431305, "actions": ["COMBINE", "HEAT", "ADD", "COOK", "STIR", "ADD", "REFRIGERATE", "COMBINE", "BOIL", "SIMMER", "PAT_DRY", "ARRANGE", "GRILL", "BROWN", "BRUSH", "REST"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 97220, "actions": ["PREHEAT", "GREASE", "DRAIN", "BLEND", "MIX", "BAKE", "COOL", "CREAM", "STIR", "SPREAD", "SPRINKLE", "CHILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 229977, "actions": ["COMBINE", "MIX", "SHAPE", "FRY", "DRAIN", "REST", "HEAT", "ADD", "COOK", "DRAIN", "COMBINE", "STIR", "ADD", "COOK", "STIR", "STIR", "SIMMER", "ADD", "WARM", "GARNISH", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 238, "actions": ["FRY", "ADD", "STIR", "ADD", "FRY", "ADD", "SIMMER"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 369714, "actions": ["HEAT", "SAUTE", "ADD", "COOK", "STIR", "ADD", "BOIL", "COOK", "ADD", "WARM", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 370711, "actions": ["DISSOLVE", "REST", "STIR", "STIR", "KNEAD", "REST", "SHAPE", "DUST", "ARRANGE", "REST", "COOK", "FRY"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 162187, "actions": ["MELT", "ADD", "SAUTE", "ADD", "SAUTE", "ADD", "STIR", "ADD", "BOIL", "ADD", "COOK", "STIR", "ADD", "COOK", "SEASON", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 120208, "actions": ["SOAK", "DRAIN", "RINSE", "BOIL", "DRAIN", "ADD", "BOIL", "SIMMER", "DRAIN", "COOL", "TRIM", "SHRED", "HEAT", "COOK", "STIR", "HEAT", "ADD", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 424471, "actions": ["MIX", "DUST", "BROWN", "COOK"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 120648, "actions": ["COMBINE", "STIR", "COAT", "MARINATE", "PREHEAT", "BAKE", "ADD", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 232146, "actions": ["BLEND", "BLEND", "ADD", "BLEND", "SHAPE", "REFRIGERATE", "PREHEAT", "SPRINKLE", "ROLL", "CUT", "BAKE", "COOL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 136825, "actions": ["PREHEAT", "GREASE", "REST", "CREAM", "ADD", "BEAT", "SPREAD", "SPRINKLE", "BAKE", "COOL", "CUT"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 235231, "actions": ["PREHEAT", "ADD", "BOIL", "SIMMER", "DRAIN", "GREASE", "ARRANGE", "MELT", "STIR", "STIR", "ADD", "STIR", "COOK", "BEAT", "STIR", "BAKE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 13940, "actions": ["RINSE", "CORE", "ROLL", "SLICE", "MELT", "ADD", "COOK", "STIR", "SPRINKLE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 431108, "actions": ["SEASON", "REST", "COOK"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 202709, "actions": ["COMBINE", "SAUTE", "BREAK", "COOK", "MIX", "MICROWAVE", "TOP", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 289756, "actions": ["PREHEAT", "SAUTE", "WARM", "DISSOLVE", "ADD", "STIR", "ADD", "MIX", "COOL", "ADD", "MIX", "SEASON", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 455513, "actions": ["SEED", "CHOP", "SAUTE", "ADD", "COOL", "ADD", "BLEND", "ADD", "BLEND", "THICKEN", "SEASON", "SERVE", "HEAT", "ADD", "BOIL", "DRAIN", "COOL", "SLICE", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 43864, "actions": ["MIX", "COOK", "MIX", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 373392, "actions": ["COMBINE", "ADD", "FRY", "SQUEEZE", "SPRINKLE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 455616, "actions": ["PREHEAT", "SEASON", "WRAP", "HEAT", "ADD", "FRY", "COOL", "FOLD", "GRILL"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 126667, "actions": ["HEAT", "FRY", "REST", "ADD", "SAUTE", "ADD", "SIMMER", "COOK", "SIMMER", "COOK", "HEAT", "FRY", "STIR", "MIX", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 116346, "actions": ["PREHEAT", "SAUTE", "ADD", "COOK", "ADD", "SPRINKLE", "ADD", "SIMMER", "REFRIGERATE", "SIMMER", "BREAK", "COOK"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 457466, "actions": ["MIX", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 457965, "actions": ["RINSE", "PEEL", "CUT", "SEASON", "MIX", "COAT", "ROLL", "SAUTE", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 440295, "actions": ["PREHEAT", "MIX", "LINE", "SPREAD", "BAKE", "CUT", "MELT", "ADD", "MIX", "COAT"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 423283, "actions": ["MELT", "ADD", "STIR", "COOK", "STIR", "ADD", "STIR", "BOIL", "SIMMER", "STIR", "TOP"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 457516, "actions": ["RINSE", "CUT", "DICE", "REST", "CHOP", "HEAT", "ADD", "SAUTE", "STIR", "SAUTE", "STIR", "REST", "WHISK", "ADD", "STIR", "PREHEAT", "HEAT", "COOK", "BROIL", "CUT", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 135656, "actions": ["SAUTE", "ADD", "SAUTE", "ADD", "SIMMER"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 180301, "actions": ["ADD", "TOSS", "SPRINKLE", "TOSS", "SPREAD", "BAKE", "STIR", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 52696, "actions": ["COOK", "DRAIN", "MASH", "MIX", "MIX", "SEASON", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 34929, "actions": ["PEEL", "SPRINKLE", "REST", "COMBINE", "REST", "FRY", "DRAIN", "SPRINKLE", "SAUTE", "MIX", "DRIZZLE", "SPRINKLE", "TOSS"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 19490, "actions": ["HEAT", "ADD", "COOK", "STIR", "REST", "ADD", "ADD", "COOK", "DRAIN", "ADD", "BOIL", "WARM", "TOP", "FOLD"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 18805, "actions": ["HEAT", "ADD", "STIR", "COOK", "ADD", "COOK", "STIR", "ADD", "BOIL", "COOK", "STIR", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 503797, "actions": ["CUT", "LAYER", "CUT", "COMBINE", "ARRANGE", "BAKE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 67626, "actions": ["COMBINE", "REST", "BOIL", "ADD", "COOK", "DRAIN", "RINSE", "DRAIN", "HEAT", "GREASE", "COOK", "REST", "SPREAD", "TOAST", "STIR", "COMBINE", "ADD", "TOSS", "TOP"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 167278, "actions": ["COMBINE", "COOK", "SAUTE", "COMBINE", "TOSS", "GARNISH", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 119423, "actions": ["HEAT", "ADD", "STIR", "ADD", "SIMMER", "ADD", "SEASON", "PREHEAT", "HEAT", "SPRINKLE", "ADD", "COOK", "BAKE", "SKIM", "GARNISH"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 181041, "actions": ["CHOP", "REST", "HEAT", "FRY", "ADD", "ADD", "BOIL", "ADD", "COOK", "ADD", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 89324, "actions": ["COMBINE", "COAT", "MARINATE", "HEAT", "ADD", "SAUTE", "SPRINKLE", "HEAT", "COOK", "SERVE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 135827, "actions": ["HEAT", "ADD", "COOK", "STIR", "STIR", "COOL", "SERVE", "REFRIGERATE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 166720, "actions": ["BOIL", "ADD", "BOIL", "SIMMER", "REST", "REST", "TRIM", "SHRED", "ADD", "COAT", "ADD", "TOSS", "LINE"], "annotator": "claude-draft", "split": "test"}
+{"recipe_id": 385704, "actions": ["REST", "COMBINE", "ADD", "MARINATE", "PREHEAT", "BAKE", "ROAST", "COMBINE", "BRUSH", "REST", "SERVE", "POUND", "ADD", "STIR"], "annotator": "claude-draft", "split": "test"}

@@ -1,0 +1,8 @@
+,n_actions,n_unique_actions,action_entropy,n_families,n_heat_stages,n_family_switches,n_unique_bigrams
+n_actions,1.0,0.905,0.8,0.733,0.6,0.921,0.981
+n_unique_actions,0.905,1.0,0.944,0.82,0.578,0.842,0.948
+action_entropy,0.8,0.944,1.0,0.826,0.543,0.747,0.854
+n_families,0.733,0.82,0.826,1.0,0.67,0.804,0.768
+n_heat_stages,0.6,0.578,0.543,0.67,1.0,0.673,0.607
+n_family_switches,0.921,0.842,0.747,0.804,0.673,1.0,0.909
+n_unique_bigrams,0.981,0.948,0.854,0.768,0.607,0.909,1.0

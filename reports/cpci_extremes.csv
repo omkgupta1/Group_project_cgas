@@ -1,0 +1,291 @@
+cuisine,kind,recipe_id,title,cpci,sequence
+african,simplest,229508,eritrean berbere red pepper spice mixture,0.0,COMBINE > MIX
+african,simplest,277459,arabian coffee,0.0,MIX > STIR
+african,simplest,138649,ethiopian fruit salad,0.0,COMBINE > ADD
+african,simplest,105181,butter bean hummus houmous,0.0,BLEND > SEASON
+african,simplest,304851,great white hunter,0.0,MIX > STIR
+african,most complex,133830,egyptian spiced carrot puree,94.2,TOAST > STIR > CHOP > ADD > TOAST > COOL > GRIND > MIX > ADD > TOAST > STIR > TOAST > COOL > GRIND > ADD > SEASON > BOIL > SIMMER > DRAIN > COOK > MASH > STIR > SEASON > SERVE
+african,most complex,362224,african chicken curry in rich palm oil,95.0,CUT > BOIL > REST > DICE > PEEL > MINCE > GRIND > CUT > REST > GRIND > COMBINE > SMOKE > ADD > REST > ADD > STIR > ADD > STIR > MIX > ADD > MIX > COOK > REST > STIR > REDUCE > STIR > CHOP > STIR > SERVE
+african,most complex,455609,sosaties south african kabobs,95.4,COOK > STIR > COOL > ADD > CHILL > DRAIN > STRAIN > REST > SKEWER > COMBINE > BOIL > COOK > REST > GRILL > BROIL > BRUSH > COOK > BOIL > SIMMER > SERVE
+african,most complex,141456,tavuk borek turkish chicken pastries,96.5,STEAM > REST > CHOP > ADD > COOK > ADD > BOIL > SIMMER > ADD > REST > STIR > CUT > BRUSH > FOLD > ROLL > BRUSH > BAKE > SERVE > SPRINKLE > SCORE > BAKE
+african,most complex,233002,warm pineapple tart with pineapple coconut sauce,97.7,ADD > STIR > BOIL > STRAIN > STIR > COOL > REFRIGERATE > ROLL > CUT > PRICK > BLEND > BRUSH > BAKE > COOL > ADD > COOK > ARRANGE > SPRINKLE > GRILL > BROIL > SERVE > GARNISH
+american,simplest,156852,louisiana swamp julep,0.0,MIX > SHAKE
+american,simplest,83012,instant potato sourdough starter,0.0,COMBINE > STIR
+american,simplest,81383,salt free cajun seasoning,0.0,MIX > SHAKE
+american,simplest,24917,salad supreme seasoning,0.0,COMBINE > MIX
+american,simplest,216412,norton s cafe olive salad muffuletta spread,0.0,COMBINE > BLEND
+american,most complex,320535,smoky sweet spareribs with sauce and beans,100.0,ADD > SIMMER > ADD > STIR > COOL > BLEND > SOAK > GRILL > MIX > COAT > REFRIGERATE > GRILL > SPREAD > COOK > ADD > SPREAD > SEAL > STIR > PRICK > SMOKE > COOK > CUT > CHOP > ADD > STIR > SERVE
+american,most complex,385351,double dutch mac cheese with chard,100.0,MELT > ADD > SAUTE > STIR > WHISK > COOK > WHISK > ADD > STIR > SEASON > COOK > COOL > SQUEEZE > CHOP > BOIL > ADD > COOK > STIR > DRAIN > STIR > TOP > SPREAD > MELT > DRIZZLE > TOSS > ADD > SPRINKLE > TOSS > SPRINKLE > BAKE > REST
+american,most complex,65647,chicken florentine panini,100.0,PRESS > BAKE > COOL > COOK > DRAIN > SQUEEZE > COMBINE > MIX > REFRIGERATE > ADD > COOK > STIR > ADD > SIMMER > STIR > POUND > ROLL > SPRINKLE > ADD > COOK > CUT > SPREAD > TOP > COOK > CUT
+american,most complex,383467,poor man s rabbit,100.0,COAT > SHAKE > DUST > BROWN > REST > SAUTE > ADD > COOK > STIR > ADD > COOK > SIMMER > BLANCH > DRAIN > PEEL > SQUEEZE > SAUTE > SEASON > MASH > STRAIN > ADD > SIMMER > WARM > SERVE
+american,most complex,213556,portabella french dips,100.0,SLICE > CUT > COMBINE > TRIM > RINSE > CHOP > ADD > BOIL > SIMMER > BRUSH > SLICE > SHAPE > SAUTE > REST > ADD > SAUTE > STRAIN > TOSS > ADD > SIMMER > ADD > SPREAD > TOAST > GRILL > ARRANGE > CUT > SERVE
+australian-nz,simplest,91718,pear kiwi berry flax seed smoothie,0.0,MIX > BLEND
+australian-nz,simplest,172982,luscious banana berry smoothie,0.0,COMBINE > MIX
+australian-nz,simplest,36977,waikiki hooker,0.0,MIX > STIR
+australian-nz,simplest,177432,creamy cola spider,0.0,COMBINE > BLEND
+australian-nz,simplest,101371,aluminium free baking powder,0.0,MIX > SHAKE
+australian-nz,most complex,230172,traditional aussie lamb,96.3,CUT > BRUSH > SPRINKLE > FILL > ROAST > BRUSH > PEEL > CUT > SCORE > COMBINE > TOSS > COOK > ROAST > BRUSH > TOSS > COOK > WRAP > STIR > COOK > ADD > STIR > SIMMER > SLICE > ARRANGE
+australian-nz,most complex,510490,sticky cinnamon buns 2,96.5,DISSOLVE > REST > WARM > MIX > STIR > COOL > COMBINE > STIR > BEAT > KNEAD > PROOF > MELT > STIR > WHISK > SPRINKLE > REST > MELT > REST > COMBINE > REST > ROLL > BRUSH > SPRINKLE > ROLL > SEAL > BRUSH > CUT > PROOF > BAKE > COOL > ROLL > SEAL > PROOF
+australian-nz,most complex,188837,bacon and cheese pie,98.6,ADD > BLEND > ADD > MIX > ADD > ROLL > PRICK > BAKE > WRAP > REFRIGERATE > SAUTE > COAT > ADD > COOK > ADD > STIR > ADD > COOK > BREAK > SPREAD > ROLL > PRICK > BRUSH > SPRINKLE > BAKE
+australian-nz,most complex,147043,butternut pumpkin pie with a brown rice crust,99.7,COMBINE > MIX > ADD > BAKE > CUT > BAKE > CUT > COOL > PUREE > ADD > SAUTE > ADD > STIR > ADD > STIR > SIMMER > DISSOLVE > STIR > ADD > SIMMER > SPREAD > BAKE > SERVE > DECORATE > SPRINKLE > REST > SERVE > TOP
+australian-nz,most complex,32202,chicken parmesan with mushroom rosemary sauce and steamed broccoli,100.0,COMBINE > MELT > ADD > MIX > COAT > PRESS > BAKE > COOK > CUT > TOSS > SHAKE > DEEP_FRY > DRAIN > REST > COOK > ADD > COOK > CUT > STEAM > COMBINE > PLATE > LAYER > DRIZZLE > ADD > SERVE
+british-irish,simplest,262795,booo berry oatmeal,0.0,STIR > ADD
+british-irish,simplest,251350,homemade chocolate spread,0.0,MIX > ADD
+british-irish,simplest,59249,shamrock milk mixer,0.0,ADD > STIR
+british-irish,simplest,477446,traditional irish coffee,0.0,STIR > WHIP
+british-irish,simplest,48916,mince pie filling meatless,0.0,COMBINE > MIX
+british-irish,most complex,424528,cranberry raspberry trifle,100.0,DUST > COMBINE > WHISK > BEAT > DISSOLVE > SIFT > FOLD > MIX > FOLD > BAKE > COOL > CREAM > MIX > ADD > WHISK > QUARTER > COOK > WHISK > STIR > COOL > REFRIGERATE > ADD > BLEND > COMBINE > SIMMER > STIR > COOL > MELT > ADD > COOK > SPRINKLE > SPREAD > CUT > TRIM > SPREAD > FILL > TOP > FILL > TOP > FILL > REFRIGERATE > GARNISH
+british-irish,most complex,415489,sheila s famous mustard glazed corned beef and cabbage,100.0,ADD > BOIL > SIMMER > COOL > REFRIGERATE > WRAP > REFRIGERATE > STRAIN > ADD > SIMMER > COOL > REFRIGERATE > TRIM > REST > GLAZE > WARM > COMBINE > BOIL > STIR > SIMMER > STIR > COOL > BRUSH > BROIL > BRUSH > COOL > SLICE > SERVE
+british-irish,most complex,316577,cauliflower and mushroom pot pie with black olive crust,100.0,MELT > SPRINKLE > STIR > COOK > WHISK > COOK > STIR > ADD > SAUTE > ADD > STIR > STEAM > REST > COOK > SIFT > DRIZZLE > MIX > DRIZZLE > FOLD > CUT > STIR > ARRANGE > BRUSH > BAKE > COOL > BOIL
+british-irish,most complex,257741,roast turkey and cranberry wellington,100.0,TRIM > TIE > SEASON > FRY > COOL > COOK > COOL > CHOP > ADD > SEASON > MIX > ADD > CHILL > ROLL > SPREAD > TOP > STUFF > PRESS > BRUSH > FOLD > CHILL > BAKE > BRUSH > REST > BAKE > MELT > ADD > COOK > ADD > COOK > ADD > BOIL > REDUCE > ADD > MIX > WHISK > BOIL > SIMMER > STRAIN > SLICE > SERVE
+british-irish,most complex,40598,salmon fish cakes with dill and spinach sauce,100.0,BOIL > DRAIN > MASH > CRUMBLE > ADD > BOIL > COOK > ADD > SEASON > MIX > SHRED > FOLD > SHAPE > CHILL > MELT > STIR > ADD > STIR > ADD > SIMMER > SHRED > STIR > COOK > DUST > SHAKE > FRY > COOK > WARM > SERVE > ADD
+canadian,simplest,90802,apple lemonade,0.0,COMBINE > STIR
+canadian,simplest,83895,west coast salmon,0.0,DRIZZLE > SPRINKLE
+canadian,simplest,218035,best ever caesar salad dressing,0.0,COMBINE > ADD
+canadian,simplest,168332,white balsamic vinaigrette,0.0,COMBINE > WHISK
+canadian,simplest,332766,nutty mozart,0.0,STIR > ADD
+canadian,most complex,266033,stuffed whole cabbage,100.0,TRIM > BOIL > BLANCH > DRAIN > MELT > ADD > SEASON > COOK > STIR > REST > WHISK > ADD > STIR > MIX > FRY > SPREAD > FOLD > ADD > FOLD > TIE > ADD > BOIL > SIMMER > REST > BOIL > SKIM > BOIL > CUT > SERVE
+canadian,most complex,316496,canadian classic tourtiere,100.0,COMBINE > CUT_IN > ADD > BLEND > SHAPE > CHILL > COOK > DRAIN > MASH > REST > SAUTE > DRAIN > ADD > SAUTE > ADD > SIMMER > STIR > COOL > CUT > ROLL > FILL > ROLL > CUT > SEAL > BRUSH > BAKE > COOL > SERVE
+canadian,most complex,147618,roasted squash and phyllo pie,100.0,THAW > SIMMER > DRAIN > REST > PEEL > CUT > ARRANGE > SPRINKLE > TOSS > ROAST > QUARTER > CUT > ADD > SPRINKLE > ADD > TOSS > REST > TOAST > SHAKE > CHOP > ADD > STIR > COOK > ADD > COOK > SPRINKLE > COOK > BRUSH > ARRANGE > SPREAD > POUND > FOLD > BRUSH > FOLD > BRUSH > BAKE > REST > COOL > WARM > CUT > SERVE
+canadian,most complex,53165,macaroni and cheese with roasted veggies pork sausage,100.0,BROWN > DRAIN > PRICK > ADD > BOIL > SIMMER > SLICE > REST > DRIZZLE > TOSS > SPREAD > ROAST > WHISK > BOIL > WHISK > COOK > WHISK > COOK > DRAIN > STIR > ADD > STIR > MIX > SPRINKLE > BAKE
+canadian,most complex,159459,chicken and olive ragout with dijon potatoes,100.0,COOK > DRAIN > REST > DRAIN > ADD > BROWN > REST > ADD > SAUTE > SPRINKLE > COOK > ADD > STIR > BOIL > STIR > SIMMER > ADD > SIMMER > CRUMBLE > SERVE > WRAP > FREEZE > THAW > BAKE > PEEL > CUT > BOIL > SIMMER > DRAIN > SHAKE > MASH > MIX > SEASON
+caribbean,simplest,319017,saoco refreshing rum drink,0.0,COMBINE > STIR
+caribbean,simplest,392697,mojito sauce,0.0,STIR > ADD
+caribbean,simplest,135130,mojo criollo,0.0,ADD > SHAKE
+caribbean,simplest,322532,nutty colada,0.0,BLEND > ADD
+caribbean,simplest,320268,ocean cruiser frozen alcoholic drink,0.0,BLEND > ADD
+caribbean,most complex,273156,pasteles en hoja dominican republic version,93.4,CUT > PAT_DRY > SPRINKLE > COOL > SHRED > COMBINE > ADD > SAUTE > ADD > COOK > DRAIN > COOK > ADD > SEASON > STIR > ADD > WARM > PEEL > GRATE > MIX > ADD > TOP > WRAP > TIE > BOIL
+caribbean,most complex,161379,calypso butternut squash soup,96.5,CUT > MICROWAVE > PEEL > CUT > BOIL > SIMMER > ADD > SPRINKLE > COOK > ADD > COOK > ADD > BOIL > SIMMER > BLEND > STIR > TOP > RINSE > DRAIN > MELT > MIX > DRIZZLE > BAKE > REST
+caribbean,most complex,503387,cuban roast pork,97.2,PUREE > MARINATE > REST > SCORE > COAT > ROAST > REST > CUT > SLICE > SHRED > SERVE > MIX > ADD > SAUTE > SERVE > PUREE > MARINATE > COOK > REST > SHRED > ADD > SAUTE > SERVE
+caribbean,most complex,520359,cuban pork roast sandwich,97.7,COMBINE > MARINATE > SEAR > SLOW_COOK > COOK > BRUSH > COOK > BRUSH > REST > SOAK > WHIP > DRIZZLE > CARAMELIZE > CUT > ADD > CARAMELIZE > STIR > CUT > TOAST > SPREAD > ADD > STUFF
+caribbean,most complex,161385,jamaican chicken patties,100.0,COOK > COOL > SHRED > CHOP > REST > PEEL > DICE > BOIL > DRAIN > MASH > REST > MELT > ADD > SAUTE > ADD > STIR > ADD > STIR > ADD > STIR > COOL > SHAPE > MIX > COAT > FRY > SERVE
+chinese,simplest,80346,fiery hot mustard,0.0,STIR > ADD
+chinese,simplest,215508,sesame orange dipping sauce,0.0,COMBINE > STIR
+chinese,simplest,33796,spicy pickled vegetables,0.0,DISSOLVE > ADD
+chinese,simplest,312992,homemade hoisin sauce,0.0,COMBINE > MIX
+chinese,simplest,317058,pan seared shrimp with ginger hoisin glaze,0.0,MIX > ADD
+chinese,most complex,501516,chinese chicken salad with peanut sesame dressing,100.0,FILL > BOIL > ADD > BOIL > SKIM > SIMMER > DRAIN > COOL > BOIL > ADD > STIR > BOIL > RINSE > DRAIN > TOSS > REST > TOAST > TOSS > ARRANGE > SPRINKLE > TOP > REFRIGERATE > STIR > COMBINE > ADD > SAUTE > STIR > COOK > COOL > SPRINKLE > SERVE
+chinese,most complex,160377,lacquered squab w gingered cabbage and fennel pear puree,100.0,ROAST > COOL > GRIND > SIFT > REST > COMBINE > BOIL > REDUCE > COOK > CHOP > SAUTE > ADD > COOK > ADD > SEASON > COOK > REST > GRILL > SEAR > REST > BRUSH > SLICE > ARRANGE > SPRINKLE > DUST
+chinese,most complex,116352,stuffed portabella asian,100.0,SOAK > RINSE > PAT_DRY > SPRINKLE > COOK > REST > PEEL > RINSE > CUT > BOIL > MASH > ADD > WHIP > REST > CHOP > ADD > SAUTE > STIR > REDUCE > STIR > MIX > REST > BEAT > ADD > MIX > ADD > MIX > COAT > BAKE > SPRINKLE > SERVE
+chinese,most complex,374694,another kung pao chicken gluten free,100.0,DICE > MARINATE > DICE > CHOP > MINCE > GRATE > REST > ROAST > REST > COMBINE > TOSS > PUREE > CRUSH > WHISK > STIR_FRY > REST > SAUTE > DRAIN > SAUTE > ADD > BOIL > ADD > TOSS > COAT > DRIZZLE > SERVE
+chinese,most complex,165363,moo shu pork,100.0,ADD > COOK > STRAIN > REST > ADD > SCRAMBLE > REST > STIR_FRY > SEASON > ADD > TOP > ROLL > BOIL > ADD > KNEAD > REST > KNEAD > ROLL > CUT > ROLL > POUND > BRUSH > POUND > ROLL > BRUSH > ADD > COOK > PEEL > LAYER > SEAL > STEAM > SERVE
+eastern-european,simplest,166772,polish cabbage and noodles,0.0,ADD > SEASON
+eastern-european,simplest,255370,buratino lemonade,0.0,MIX > ADD
+eastern-european,simplest,311251,bread machine buckwheat bread,0.0,ADD > BLEND
+eastern-european,simplest,242877,russian raspberry,3.5,MIX > TOP
+eastern-european,simplest,305179,hungarian cheese spread liptauer,3.5,CREAM > REFRIGERATE
+eastern-european,most complex,475908,n y i lasagna,98.3,REST > COOK > DRAIN > REST > DICE > SAUTE > DRAIN > REST > THAW > SQUEEZE > REST > DICE > SLICE > SAUTE > ADD > MIX > REST > MIX > REST > COMBINE > LAYER > TOP > LAYER > BAKE > TOP > BAKE > TOP > SLICE > SERVE
+eastern-european,most complex,451199,old fashioned authentic hunky halupki,100.0,CORE > BOIL > COOK > LAYER > CUT > MIX > FILL > ROLL > FOLD > TOP > LAYER > SPRINKLE > LAYER > ADD > LAYER > MIX > ADD > BAKE > SERVE > ROAST > DICE > REFRIGERATE > RINSE > DRAIN > BOIL > MASH
+eastern-european,most complex,223266,rabbit baked in clay with wild mushrooms and sour cream pecheny,100.0,SOAK > DRAIN > PAT_DRY > CHOP > REST > FRY > REST > ADD > BROWN > MELT > ADD > SAUTE > STIR > COMBINE > ADD > BOIL > ADD > BAKE > SLICE > MELT > ADD > SAUTE > PRESS > COMBINE > WHISK > COOK > STIR > BAKE > SERVE
+eastern-european,most complex,143040,polish style roast chicken,100.0,COMBINE > PUREE > SPREAD > COAT > SPREAD > ROAST > DRIZZLE > ROAST > BRUSH > CHILL > ADD > BOIL > ADD > SKIM > ADD > BOIL > STRAIN > SIMMER > BLEND > WHISK > COOK > WHISK > SEASON > SLICE > SERVE
+eastern-european,most complex,35722,uncle bill s russian cabbage rolls,100.0,ADD > BOIL > COOK > REST > COOL > ADD > MICROWAVE > COOK > DRAIN > COOL > REST > ADD > SAUTE > BROWN > MIX > CUT > ROLL > FOLD > PROOF > BLEND > ADD > BAKE > COOL > SERVE > REDUCE
+french,simplest,163931,provencal seasoning salt,0.0,ADD > BLEND
+french,simplest,207690,michelle s french mayonnaise in a flash,0.0,MIX > ADD
+french,simplest,403404,quatre pices four spices,0.0,COMBINE > MIX
+french,simplest,232534,easy chocolate souffle,0.0,BEAT > ADD
+french,simplest,175412,benne seed dressing sesame seed dressing,0.0,ADD > BLEND
+french,most complex,33937,gateau marjolaine marjolaine cake,100.0,COMBINE > COOK > COOL > BREAK > BLEND > BAKE > SHAKE > COOL > GRIND > MIX > REDUCE > BEAT > FOLD > SPREAD > BAKE > COOL > MELT > CUT > SPREAD > CHILL > COMBINE > BOIL > BEAT > MELT > STIR > CHILL > SPREAD > TOP > SPREAD > TOP > FROST > SPRINKLE > PEEL > DECORATE
+french,most complex,136085,mccall s cooking school turkey tetrazzini,100.0,MELT > STIR > ADD > STIR > BOIL > BEAT > COOK > STIR > BOIL > ADD > COOK > DRAIN > ADD > TOSS > COMBINE > ADD > MIX > BAKE > ARRANGE > SPRINKLE > REFRIGERATE > BAKE > WARM > FOLD > FREEZE > SERVE > REST > BAKE > BOIL > SIMMER > STRAIN > BOIL
+french,most complex,185220,french lamb loaf with mustard,100.0,TOAST > COOL > BLEND > REST > ADD > SAUTE > ADD > SAUTE > SEASON > SAUTE > DRAIN > ADD > COOK > STIR > ADD > COOL > STIR > FOLD > COOL > FILL > ADD > PRESS > BRUSH > WRAP > BAKE > REST > CUT > GARNISH > SERVE
+french,most complex,399924,sea bass w mediterranean vegetables and bouillabaisse sauce al,100.0,PEEL > CUT > SEED > ARRANGE > DRIZZLE > PEEL > CRUSH > SPRINKLE > TEAR > SPRINKLE > ROAST > PEEL > MINCE > DICE > PEEL > MINCE > FRY > ADD > COOK > ADD > REDUCE > ADD > SEASON > REST > SOAK > DICE > BROWN > MIX > SEASON > SEAL > COOK > DEEP_FRY > FRY > ARRANGE > GARNISH > SERVE
+french,most complex,418779,scallion wild rice crepes mushroom filled w red pepper sauce,100.0,BOIL > ADD > COOK > DRAIN > BLEND > STIR > REST > ROAST > REST > PEEL > CHOP > SEASON > SOAK > SQUEEZE > RINSE > CHOP > SAUTE > TOSS > ADD > SAUTE > ADD > SOAK > BOIL > SEASON > COOK > BRUSH > COOK > TOP > BRUSH > SPREAD > FOLD > ARRANGE > BRUSH > BAKE > TOP > BRUSH
+german,simplest,503674,german style tomato salad,0.0,MIX > TOSS
+german,simplest,452703,german easter eggs ostereier,0.0,COAT > ARRANGE
+german,simplest,60624,german nudelsalat noodle salad,0.0,MIX > ADD
+german,simplest,305595,drunk german,0.0,ADD > STIR
+german,simplest,59604,red bell pepper spread with ham,0.0,ADD > BLEND
+german,most complex,141098,sauerbraten with potato dumplings and applesauce,93.4,SEASON > COMBINE > MARINATE > BOIL > REST > DRAIN > SAUTE > BOIL > SIMMER > MELT > STIR > BLEND > BROWN > STIR > ADD > PEEL > MASH > ADD > SHAPE > CHILL > COOK > ADD > STIR > COOK > SERVE > COAT
+german,most complex,252547,german style casserole,96.7,PRICK > BROWN > COOK > REST > COOK > BREAK > REST > ADD > COOK > CUT > PEEL > CUT > ADD > COOK > STIR > SPRINKLE > STIR > COMBINE > STIR > TOSS > ARRANGE > BAKE > SPRINKLE
+german,most complex,497233,rhineland sauerbraten,99.9,PEEL > DICE > CARAMELIZE > DEGLAZE > SIMMER > ADD > SIMMER > ADD > BOIL > SIMMER > COOL > MARINATE > PAT_DRY > STRAIN > DUST > SEAR > REST > ROAST > ADD > CARAMELIZE > DEGLAZE > BOIL > ADD > BOIL > STRAIN > PRESS > BOIL > ADD > SIMMER > SEASON > SERVE
+german,most complex,178749,bienenstich iii german bee sting cake,100.0,COMBINE > KNEAD > PROOF > ROLL > SPREAD > PROOF > MELT > ADD > STIR > SPREAD > PROOF > BAKE > COOL > STIR > BOIL > WHISK > STIR > DRIZZLE > BOIL > STIR > MIX > PROOF > REFRIGERATE > BEAT > FOLD > CUT > SLICE > FILL > CHILL > SERVE
+german,most complex,409947,traditional bavarian beef sauerbraten,100.0,COMBINE > WRAP > TIE > ADD > BOIL > COOL > PRICK > MARINATE > PAT_DRY > STRAIN > COMBINE > MIX > SMOKE > COAT > SEAR > ADD > BOIL > BRAISE > STRAIN > ADD > BOIL > ADD > SLICE > ARRANGE > GARNISH > TOP
+greek,simplest,171939,basil and feta spread,0.0,BLEND > ADD
+greek,simplest,169988,feta cheese dressing,0.0,COMBINE > BLEND
+greek,simplest,427723,watermelon feta salad,0.0,MIX > TOSS
+greek,simplest,424018,perfect cup of greek tea,0.0,ADD > STIR
+greek,simplest,304748,tomato feta dip,0.0,COMBINE > ADD
+greek,most complex,223997,low fat moussaka,100.0,PEEL > SLICE > SPRINKLE > REST > PRESS > COAT > SPRINKLE > ARRANGE > BAKE > REST > ADD > SAUTE > STIR > BOIL > SIMMER > COOL > MELT > ADD > STIR > ADD > STIR > ADD > BOIL > COOK > STIR > ADD > BLEND > STIR > COAT > LAYER > TOP > BAKE
+greek,most complex,474688,moussaka vegan or vegetarian you choose,100.0,DICE > SIMMER > DRAIN > WHISK > ADD > STIR > REFRIGERATE > MARINATE > SHAKE > SWEAT > RINSE > SQUEEZE > COAT > FRY > DRAIN > SPREAD > BAKE > ADD > STIR > SAUTE > ADD > STIR > BAKE > MELT > WHISK > ADD > WHISK > SPRINKLE > REST
+greek,most complex,101914,eggplant aubergine with garlic cream sauce,100.0,SWEAT > SAUTE > ADD > BOIL > SIMMER > BOIL > DRAIN > PEEL > SIMMER > REST > RINSE > DRAIN > BRUSH > BAKE > DRAIN > REDUCE > WHISK > COOK > STIR > WHISK > COOK > STIR > ADD > STIR > BEAT > SPREAD > TOP > SPREAD > TOP > SPRINKLE > BAKE
+greek,most complex,178968,vegetable moussaka,100.0,SPRINKLE > ARRANGE > REST > PAT_DRY > BRUSH > ARRANGE > BAKE > COOL > REDUCE > ADD > SAUTE > MIX > SAUTE > MIX > ADD > COOK > SEASON > ARRANGE > SPRINKLE > MELT > WHISK > STIR > WHISK > SIMMER > STIR > WHISK > SEASON > WHISK > SPRINKLE > BAKE > COOL
+greek,most complex,22965,eggplant aubergine moussaka,100.0,PEEL > SLICE > SPRINKLE > REST > RINSE > DRAIN > SAUTE > ADD > COOK > DRAIN > MIX > SIMMER > COOL > BEAT > STIR > ADD > SPRINKLE > ARRANGE > ADD > TOP > BAKE > REST > CUT > SERVE > MELT > STIR > COOK > STIR > BEAT > ADD > STIR > ADD
+indian,simplest,251811,strawberry and hazelnut lassi,0.0,SERVE > GARNISH
+indian,simplest,10398,raita,0.0,STIR > SEASON
+indian,simplest,256490,mango lassi frozen yogurt for ice cream maker,0.0,COMBINE > ADD
+indian,simplest,448067,easy chai masala,0.0,MIX > ADD
+indian,simplest,394995,rice cooker coconut rice,0.0,ADD > STIR
+indian,most complex,271524,indian moghul chicken biryani,100.0,PEEL > CHOP > BLEND > ADD > MIX > PEEL > SLICE > HALVE > ADD > FRY > STIR > SQUEEZE > MIX > REST > CUT > QUARTER > PRICK > MIX > REFRIGERATE > BOIL > SIMMER > REST > BOIL > STIR > SOAK > ADD > COOK > DRAIN > SPRINKLE > CUT > BAKE > SPRINKLE > SERVE
+indian,most complex,194691,malai kofta curry,100.0,BOIL > COOL > PEEL > GRATE > RINSE > SEED > CHOP > PEEL > CUT > BOIL > DRAIN > COOL > GRIND > MIX > STUFF > DEEP_FRY > DRAIN > ADD > COOK > ADD > COOK > ADD > COOK > MIX > ADD > BOIL > SIMMER > STIR > SERVE
+indian,most complex,124316,lentil dhal with roasted garlic,100.0,DRIZZLE > ROAST > RINSE > DRAIN > BOIL > STIR > MELT > COOK > STIR > ADD > STIR > COOL > CUT > SQUEEZE > MASH > ADD > SEASON > COOK > STIR > ADD > MIX > FRY > ADD > COOK > REST > MELT > FRY > STIR > GARNISH > SERVE
+indian,most complex,511926,serious eats chicken tikka masala maybe the best,100.0,SCORE > PAT_DRY > MARINATE > COMBINE > MIX > REST > COMBINE > WHISK > REFRIGERATE > MARINATE > BLEND > ADD > BLEND > ADD > COOK > ADD > COOK > ADD > SIMMER > PUREE > STIR > SEASON > REST > COOK > SPREAD > GRILL > COOK > REST > COOK > BROIL > REST > CUT > SIMMER > COOK > STIR > SPRINKLE > SERVE
+indian,most complex,82079,pleasure in every spoon indian mutton lamb biryani,100.0,SOAK > DRAIN > CUT > SOAK > MARINATE > FRY > DRAIN > COOK > STRAIN > ADD > STIR_FRY > STIR > STIR_FRY > ADD > COOK > MIX > STIR > BOIL > REDUCE > COOK > ADD > COOK > STIR > ADD > PRESSURE_COOK > COOK > ARRANGE > PROOF > SPREAD > SPRINKLE > TOP > SPREAD > COOK > GARNISH > SERVE
+italian,simplest,171867,italian surfer with a russian attitude,0.0,MIX > ADD
+italian,simplest,292088,italian easter cake pastiera napoletana,0.0,COMBINE > ADD
+italian,simplest,48963,mozzato salad aka caprese,0.0,GARNISH > DRIZZLE
+italian,simplest,89434,100 semolina bread,0.0,MIX > ADD
+italian,simplest,17590,low fat creamy italian salad dressing,0.0,BLEND > ADD
+italian,most complex,68907,cannelloni or manicotti with chicken,100.0,COMBINE > MARINATE > ADD > COOK > DRAIN > REST > STRAIN > REST > ADD > SIMMER > ADD > POACH > BLEND > DRAIN > CHOP > ADD > REST > MELT > WHISK > COOK > STIR > WHISK > BOIL > WHISK > ADD > BOIL > WHISK > SIMMER > STIR > FILL > BOIL > ADD > COOK > DRAIN > FILL > PROOF > ARRANGE > SPRINKLE > BAKE > BROIL > SERVE
+italian,most complex,316935,tomato mozzarella tagliatelle timballo,100.0,ADD > SAUTE > CRUSH > ADD > STIR > SEASON > COOK > STIR > BOIL > ROLL > ADD > COOK > DRAIN > TOSS > ADD > MIX > REST > DUST > COAT > ADD > MIX > PRESS > SPRINKLE > BAKE > REST > CUT
+italian,most complex,286652,cannelloni two ways spinach ricotta beef ragu,100.0,ADD > SAUTE > ADD > SAUTE > ADD > SAUTE > STIR > ADD > SIMMER > STIR > COOL > ADD > SAUTE > ADD > SIMMER > STIR > SEASON > RINSE > DRAIN > SQUEEZE > THAW > SQUEEZE > WHISK > ADD > FOLD > SEASON > MELT > ADD > STIR > ADD > STIR > SIMMER > COOK > SEASON > ADD > COOK > COOL > FILL > ROLL > SHAPE > TOP > SPRINKLE > BAKE > REST > SERVE
+italian,most complex,74954,deep dish spinach pizza,100.0,PROOF > MIX > ADD > STIR > BLEND > KNEAD > PROOF > WRAP > REFRIGERATE > SAUTE > ADD > BREAK > ADD > SIMMER > STIR > COOK > DRAIN > RINSE > SQUEEZE > CHOP > SAUTE > ADD > COOK > REST > MIX > REST > SPRINKLE > ROLL > SPREAD > SPRINKLE > ARRANGE > BAKE > REST > CUT
+italian,most complex,64469,crabby veggie bake it like lasagna,100.0,SHRED > REST > SLICE > REST > BOIL > COOK > BOIL > DRAIN > CHOP > REST > RINSE > SLICE > REST > BRUSH > CUT > SLICE > REST > CHOP > REST > DRAIN > CHOP > PAT_DRY > CHOP > MELT > SAUTE > ADD > MIX > REST > COAT > WARM > BROWN > ADD > MIX > REST > ADD > MIX > REST > PROOF > ADD > SPRINKLE > BAKE > REDUCE > COAT > REST > SERVE
+japanese,simplest,522887,japanese style salad dressing,0.0,SHAKE > ADD
+japanese,simplest,338591,plum salad dressing,0.0,COMBINE > SHAKE
+japanese,simplest,246837,sake bloody mary,0.0,ADD > STIR
+japanese,simplest,34523,orange ginger dressing,0.0,ADD > BLEND
+japanese,simplest,392006,shogayu hot ginger drink,0.0,MIX > STIR
+japanese,most complex,464582,golden sesame tofu,90.7,ADD > TOAST > STIR > DRAIN > PRESS > WRAP > REST > SLICE > DUST > ADD > FRY > ADD > FRY > STIR > BOIL > COOK > ADD > TOSS > REST > SPRINKLE > SEASON > STIR_FRY
+japanese,most complex,426069,emeril s chicken tempura with plum sauce and stir fried veggies,91.9,COAT > SHAKE > REST > BEAT > ADD > MIX > COAT > SHAKE > ADD > FRY > DRAIN > COMBINE > STIR > BOIL > STIR > SIMMER > COOL > COMBINE > REST > ADD > COOK > STIR > ADD > STIR_FRY > ADD > STIR_FRY > ADD > STIR > COOK > STIR > SERVE
+japanese,most complex,486302,sesame chicken and noodles in mushroom broth,93.4,REST > SQUEEZE > SLICE > REST > BOIL > ADD > COOK > DRAIN > REST > SPRINKLE > COAT > PRESS > ADD > COOK > REST > ADD > CUT > COOK > ADD > STRAIN > COOK > SLICE > GARNISH > SERVE
+japanese,most complex,78082,korroke with tonkatsu sauce japanese potato croquettes with eas,93.4,BOIL > CRUMBLE > COOK > STIR > ADD > SAUTE > COMBINE > ADD > COOK > DRAIN > MASH > COMBINE > ADD > BLEND > SHAPE > COAT > ARRANGE > REFRIGERATE > DEEP_FRY > DRAIN > SERVE > DRIZZLE > COMBINE > WHISK > ADD > MIX
+japanese,most complex,531223,home style sushi over rice chirashizushi,100.0,STIR > FILL > BOIL > ADD > COOK > DRAIN > SLICE > ADD > MARINATE > CUT > DICE > TOSS > BROWN > BLANCH > DRAIN > SLICE > REST > BEAT > ADD > STIR > WARM > COOK > COOL > CUT > REST > COMBINE > SIMMER > STIR > ADD > COOK > COOL > SLICE > REST > COMBINE > STIR > SPREAD > SPRINKLE > MIX > CUT > MIX > COOL > MIX > ARRANGE > GARNISH > SERVE > COOK
+jewish,simplest,498778,hummus jalapeno flavored,1.2,BLEND > ADD > BLEND
+jewish,simplest,109424,max benny s potato latkes,3.5,COMBINE > REST
+jewish,simplest,115406,charoset ashkenazi,3.5,COMBINE > REFRIGERATE
+jewish,simplest,367885,ashkenazi charoset,3.5,CHOP > STIR
+jewish,simplest,158380,classic european haroset charoset for passover,3.5,CHOP > MIX
+jewish,most complex,151777,wild mushroom potato kugel,93.4,SOAK > STRAIN > RINSE > PAT_DRY > CHOP > ADD > SAUTE > STIR > SEASON > COOK > STIR > SEASON > GRATE > RINSE > DRAIN > SQUEEZE > COMBINE > LAYER > SPREAD > ADD > DRIZZLE > BAKE > REST > WARM
+jewish,most complex,24480,overnight caramelized apple matzoh brie,93.4,PEEL > CORE > CUT > MELT > ADD > COOK > STIR > ADD > COOK > REST > BOIL > STIR > ADD > STIR > SIMMER > STIR > REST > BREAK > SPREAD > WHISK > BEAT > SOAK > SPREAD > REFRIGERATE > BAKE > BROWN > SERVE
+jewish,most complex,159935,better than bubbe s matzo ball soup,95.5,COMBINE > BOIL > SKIM > CUT > HALVE > CUT > REST > SIMMER > ADD > SIMMER > STRAIN > CUT > TEAR > ADD > SIMMER > ADD > STIR > REST > STRAIN > ADD > COMBINE > STIR > REFRIGERATE > FILL > BOIL > SHAPE > ADD > SIMMER > REST > WARM > SERVE
+jewish,most complex,487694,stuffed vine leaves with cheese dressing rsc,95.9,ADD > COOK > STIR > ADD > COOK > STIR > ADD > COOK > RINSE > WARM > DRAIN > MIX > REST > FOLD > ROLL > FOLD > TEAR > FOLD > FILL > ADD > BOIL > STEAM > MELT > ADD > MIX > SIMMER > COOK > STIR > BOIL > ADD > STIR > ADD > STIR > REST > WARM > DRIZZLE > SERVE
+jewish,most complex,309135,bagels 101 using a stand mixer,96.5,KNEAD > ADD > COMBINE > ADD > KNEAD > ADD > KNEAD > PROOF > ROLL > PRICK > SHAPE > ROLL > WRAP > POUND > PROOF > FILL > BOIL > SIMMER > ADD > BRUSH > MIX > CREAM > BRUSH > DISSOLVE > BOIL > WHISK > BRUSH > COAT > SPRINKLE > BAKE > SLICE > THAW > TOAST > GRIND
+korean,simplest,198820,korean barbecue sauce,0.0,STIR > BLEND
+korean,simplest,30463,sesame bean sprouts,3.5,DRAIN > TOSS
+korean,simplest,131649,korean style salad dressing,6.0,COMBINE > WHISK > SHAKE
+korean,simplest,144456,bulgogi,9.5,TRIM > COMBINE > ADD
+korean,simplest,256502,korean baesuk frozen yogurt for ice cream maker,9.5,CHOP > COMBINE > ADD
+korean,most complex,321457,chapchae noodles with beef and mixed vegetables,81.7,SPRINKLE > TOSS > ADD > TOSS > REFRIGERATE > ADD > STIR_FRY > REST > DRAIN > RINSE > DRAIN > CUT > ADD > STIR_FRY > ADD > STIR_FRY > ADD > STIR_FRY > ADD > STIR_FRY > ADD > STIR > COMBINE > STIR > DRIZZLE > STIR > COOK > SPRINKLE
+korean,most complex,358797,bibimbap,81.9,STIR > ADD > STIR > REST > COOK > SAUTE > ADD > SAUTE > ADD > BLANCH > DRAIN > COOK > REST > ADD > FRY > ADD > SPRINKLE > TOP > SERVE > BREAK > STIR
+korean,most complex,30306,korean beef vegetables with noodles chap jae,84.6,BROWN > CRUMBLE > COOK > REST > SOAK > CUT > COOK > DRAIN > RINSE > DRAIN > SQUEEZE > STIR_FRY > STIR > ADD > MIX > WARM > SERVE
+korean,most complex,14338,beef vegetables with noodles chapchae,86.6,SEASON > SPRINKLE > REST > STIR > RINSE > DRAIN > CUT > STIR_FRY > SPRINKLE > STIR_FRY > ADD > CUT > STIR_FRY > ADD > COOK > DRAIN > RINSE > COOL > STIR_FRY > ADD > TOSS > SPRINKLE
+korean,most complex,374932,korean chicken soup,87.7,COMBINE > BOIL > SIMMER > CUT > REFRIGERATE > SIMMER > STRAIN > RINSE > BOIL > SEASON > COOK > DRAIN > COOL > DRAIN > ADD > COOK > ADD > SEASON > SIMMER > ADD > SIMMER > SERVE
+mexican,simplest,170971,avocado green salad,0.0,ADD > MIX
+mexican,simplest,218497,sooz s semi homemade salsa,0.0,BLEND > STIR
+mexican,simplest,431984,chipotle grill inspired tomatillo green chili salsa,0.0,COMBINE > BLEND
+mexican,simplest,33978,take 5 bean dip,0.0,BLEND > ADD
+mexican,simplest,324738,creamy chicken black bean tacos,0.0,ADD > STIR
+mexican,most complex,369836,shrimp and cotija enchiladas with salsa verde and crema mexicana,100.0,BRUSH > ARRANGE > CUT > BROIL > CHAR > REST > PEEL > ADD > PEEL > CHOP > ADD > BLEND > SEASON > ADD > SAUTE > ADD > SAUTE > TOSS > SPREAD > LAYER > WRAP > MICROWAVE > COAT > SPRINKLE > ROLL > SPREAD > BAKE > SPRINKLE > DRIZZLE > GARNISH > DRIZZLE
+mexican,most complex,343894,xochipilli s ancho pork tamales,100.0,REFRIGERATE > COMBINE > MICROWAVE > COOL > COMBINE > BLEND > COMBINE > CUT > ADD > STIR > CHILL > SOAK > DRAIN > COMBINE > MICROWAVE > COMBINE > BLEND > CHILL > TOP > ADD > SEAL > MARINATE > BAKE > REST > SHRED > TOSS > PRESS > FOLD > FILL > TOP > STEAM > ADD > REST > SERVE > WARM
+mexican,most complex,75827,mexican chocolate and dulce de leche crepes torte,100.0,WHISK > REST > BRUSH > COOK > BRUSH > BOIL > ADD > REST > WHISK > PRESS > HALVE > FILL > SPREAD > TOP > PRESS > FILL > SPREAD > TOP > FOLD > PRESS > BAKE > COOL > SIFT > WARM
+mexican,most complex,19539,pollo fundido,100.0,FILL > ADD > BOIL > COOL > SKIM > SHRED > REST > FILL > CHOP > ADD > SIMMER > CRUSH > ADD > SIMMER > DRAIN > BLEND > REST > ROLL > FOLD > FRY > REST > SOAK > CUT > BAKE > SERVE
+mexican,most complex,344755,roasted poblano and corn soup,100.0,ROAST > COOL > PEEL > RINSE > PAT_DRY > DICE > REST > TOAST > SHAKE > ADD > SIMMER > REST > MELT > ADD > SAUTE > ADD > SAUTE > STIR > STRAIN > SIMMER > COOL > PUREE > STIR > ADD > WARM > STIR > GARNISH > SERVE
+middle-eastern,simplest,240318,simple palestinian salad,0.0,COMBINE > MIX
+middle-eastern,simplest,428039,muzlu sut milk and banana drink,0.0,BLEND > MIX
+middle-eastern,simplest,246184,hummus with a twist,0.0,BLEND > ADD
+middle-eastern,simplest,464145,citrus mint cooler,0.0,MIX > ADD
+middle-eastern,simplest,106362,best ever hummus,0.0,COMBINE > BLEND
+middle-eastern,most complex,233659,cauliflower and chicken makloubeh,99.2,SOAK > FRY > ADD > BOIL > SIMMER > DRAIN > PAT_DRY > FRY > DRAIN > WARM > ADD > COOK > ARRANGE > ADD > BOIL > SOAK > DRAIN > SIMMER > COOK > MIX > CHILL > SPRINKLE > COOL > SPRINKLE > SERVE
+middle-eastern,most complex,388929,sweet afghani rice with lemon chicken zarda palau,99.6,BOIL > DRAIN > RINSE > ADD > BOIL > REST > FRY > ADD > SEASON > ADD > FRY > ADD > SIMMER > BOIL > ADD > BOIL > DRAIN > STRAIN > TOSS > SPREAD > ARRANGE > SPREAD > COOK > STEEP > ARRANGE > REST > TOP > GARNISH > SERVE
+middle-eastern,most complex,38063,yummy stuffed eggplant with meat and rice,100.0,CUT > HALVE > PEEL > SPRINKLE > ADD > BOIL > RINSE > DRAIN > ADD > COOK > COOL > MIX > CHOP > ADD > SPRINKLE > SAUTE > STIR > COOL > MIX > BROIL > MICROWAVE > RINSE > PAT_DRY > FILL > MIX > ADD > BAKE > BRUSH
+middle-eastern,most complex,290475,stunning javaher polow persian jewelled rice,100.0,CUT > PEEL > JULIENNE > CUT > COMBINE > BOIL > STRAIN > COMBINE > BOIL > ADD > BOIL > STRAIN > RINSE > STRAIN > BOIL > STIR > STRAIN > MELT > ADD > MIX > SPREAD > ADD > SPRINKLE > ADD > COOK > SOAK > SLICE > FRY > BROWN > ADD > COOK > TOAST > GARNISH > SPRINKLE > SERVE
+middle-eastern,most complex,495250,persian samosas,100.0,PEEL > DICE > BOIL > DICE > SAUTE > SEASON > SAUTE > ADD > SAUTE > REST > BROWN > ADD > COOK > CORE > DICE > DRAIN > MASH > SEASON > CUT > FOLD > FRY > BROWN > BAKE > BRUSH
+moroccan,simplest,421357,harissa couscous,0.0,ADD > STIR
+moroccan,simplest,503579,ras el hanout,0.0,COMBINE > MIX
+moroccan,simplest,505493,yogurt mint and golden raisin dressing,0.0,BLEND > STIR
+moroccan,simplest,265068,got the 2bleu s hot sauce,0.0,ADD > PUREE
+moroccan,simplest,176089,orange cucumber relish with chile peppers and mint,0.0,COMBINE > MIX
+moroccan,most complex,149986,bisteeya,100.0,TOSS > COAT > MARINATE > COOK > BOIL > SIMMER > REST > STRAIN > BOIL > TOAST > ADD > REST > ADD > SIMMER > STIR > COOK > ADD > COOL > SHRED > REST > ARRANGE > FOLD > SPRINKLE > FOLD > BAKE > DUST
+moroccan,most complex,124178,moroccan spiced pie,100.0,MIX > STIR > REST > ROAST > GRIND > MIX > TOSS > ROAST > REST > ADD > COOK > STIR > ADD > STIR > REST > BLEND > STIR > MELT > BRUSH > TOP > BRUSH > BAKE > BROWN > WARM > ADD > SAUTE > SERVE
+moroccan,most complex,450085,moroccan spiced pastitsio with lamb and feta,100.0,ADD > SAUTE > ADD > COOK > BREAK > STIR > BOIL > SIMMER > STIR > SEASON > SIMMER > MELT > ADD > WHISK > COOK > WHISK > ADD > WHISK > BOIL > WHISK > SIMMER > MASH > SEASON > CHILL > WHISK > COOK > STIR > DRAIN > MIX > ADD > STIR > SPREAD > TOP > SPRINKLE > BAKE > REST
+moroccan,most complex,94396,moroccan chicken bundles,100.0,COOK > STIR > ADD > SIMMER > SHRED > REST > SKIM > SIMMER > STIR > SEASON > COOK > STIR > BRUSH > SIFT > TOP > BRUSH > HALVE > ARRANGE > SPREAD > ROLL > FILL > BRUSH > SPRINKLE > PRESS > CUT > ARRANGE > BAKE > CUT > COAT > BAKE
+moroccan,most complex,358110,moroccan style chicken pie,100.0,ADD > SAUTE > MIX > STIR > SPRINKLE > STIR > ADD > SIMMER > ADD > SIMMER > REDUCE > STIR > REST > SHRED > SIMMER > STIR > SEASON > FILL > COOL > CHILL > GRIND > LAYER > CUT > BRUSH > SPRINKLE > TOP > BRUSH > SPRINKLE > BRUSH > SPRINKLE > LAYER > TOP > DRIZZLE > CUT > CHILL > BAKE > COOL > CUT
+other-southeast-asian,simplest,330613,vegetable care,0.0,STIR > MIX
+other-southeast-asian,simplest,447215,lao papaya salad,3.5,POUND > ADD
+other-southeast-asian,simplest,203230,banana orange smoothie,3.5,MIX > SERVE
+other-southeast-asian,simplest,316212,pineapple lemon punch,3.5,MIX > SERVE
+other-southeast-asian,simplest,440673,indonesia inspired salad dressing,3.5,MIX > TOP
+other-southeast-asian,most complex,14851,spicy shrimp with green beans red pepper,86.4,RINSE > PAT_DRY > SPRINKLE > REFRIGERATE > BOIL > ADD > SIMMER > DRAIN > RINSE > CUT > REST > STIR > REST > DRAIN > ADD > STIR_FRY > REST > WARM > ADD > STIR_FRY > ADD > STIR_FRY > STIR > ADD > STIR
+other-southeast-asian,most complex,231544,curry puffs,86.9,ADD > STIR > BEAT > STIR > BEAT > REST > FRY > ADD > SAUTE > STIR > ADD > MIX > BLEND > ADD > BOIL > ADD > COOK > STIR > SIMMER > SPREAD > FOLD > BRUSH > FOLD > CHILL > FRY > DRAIN > SERVE > GARNISH
+other-southeast-asian,most complex,402751,gulai bagar western sumatran curry,87.8,ROAST > STIR > ADD > GRIND > STIR_FRY > ADD > STIR > COOK > WRAP > ADD > SIMMER > ADD > SIMMER > SERVE > SLICE > SKIM > BOIL
+other-southeast-asian,most complex,14852,mixed vegetable salad with peanut sauce gado gado,91.1,SHAPE > DRAIN > TOP > REST > CUT > SPRINKLE > FRY > BLANCH > ARRANGE > GARNISH > COAT > POUND > CHOP > FRY > GRIND > ADD > COOK > ADD > BOIL > STIR > SIMMER > SEASON
+other-southeast-asian,most complex,42494,fresh vegetable lumpia,94.4,COOK > REST > MIX > BOIL > ADD > STIR > SERVE > SOAK > SAUTE > ADD > COOK > ADD > COOK > STRAIN > ADD > SEASON > COOK > COOL > DRAIN > ADD > WRAP > SERVE
+pacific-islands,simplest,80796,hawaiian marinade,0.0,COMBINE > SHAKE
+pacific-islands,simplest,457936,hawaiian ham cheese,0.0,SPREAD > FILL
+pacific-islands,simplest,114043,hawaiian b b q sauce,0.0,COMBINE > STIR
+pacific-islands,simplest,31689,hawaiian pesto,0.0,COMBINE > ADD
+pacific-islands,simplest,455625,tiki tini,0.0,COMBINE > SHAKE
+pacific-islands,most complex,359757,okinawan purple sweet potato pie with haupia topping,84.6,CREAM > ADD > PRESS > BAKE > COOL > PEEL > DICE > STEAM > WHIP > MASH > REST > COOL > CREAM > ADD > MIX > FOLD > BAKE > COOL > COMBINE > ADD > WHISK > COOL > REFRIGERATE
+pacific-islands,most complex,431305,authentic hawaiian huli huli chicken,85.1,BRINE > COMBINE > ADD > COOK > STIR > ADD > REFRIGERATE > GLAZE > COMBINE > BOIL > SIMMER > PAT_DRY > ARRANGE > GRILL > BROWN > BRUSH > REST
+pacific-islands,most complex,62829,waikiki beach chicken and pineapple,86.6,REST > TRIM > COAT > SHAKE > DRAIN > REST > ADD > COMBINE > BLEND > ADD > BOIL > WHISK > BOIL > WHISK > BAKE > SLICE > REST > BAKE > TOP > DRIZZLE > SERVE > BOIL
+pacific-islands,most complex,89305,pineapple stuffed cornish game hens,99.7,SPRINKLE > REST > DRAIN > COMBINE > COAT > ADD > TOSS > STUFF > TIE > REST > ADD > BAKE > BRUSH > STIR > BRUSH > BAKE > BRUSH > BAKE > SKIM > COMBINE > ADD > BOIL > COOK > STIR > SERVE > STUFF
+pacific-islands,most complex,66694,hawaiian cheesecake,100.0,DUST > CHOP > STIR > MIX > MELT > DRIZZLE > TOSS > PRESS > BAKE > COOL > REST > REDUCE > PEEL > CUT > ADD > BEAT > ADD > BEAT > BAKE > COOL > CHILL > COOL > STIR > SPREAD > SPRINKLE > CREAM
+portuguese,simplest,371008,portuguese corn bread for the bread machine broa,0.0,STIR > ADD
+portuguese,simplest,454213,olive oil dip,3.5,COAT > SERVE
+portuguese,simplest,483270,molho cru portuguese sauce for fried fish,3.5,MIX > SERVE
+portuguese,simplest,367617,piri piri dressing,3.5,BLEND > SERVE
+portuguese,simplest,483232,cacoila portuguese stewed pork,9.5,CUT > COMBINE > BLEND
+portuguese,most complex,452615,portuguese barbequed chicken,87.8,RINSE > PAT_DRY > ADD > COOK > REST > COMBINE > REFRIGERATE > REST > ADD > BAKE > BRUSH > ADD > COOK > REST > STRAIN > SERVE > ADD > GRILL > BRUSH > GRILL
+portuguese,most complex,2922,pao doce portuguese sweet bread,92.1,BOIL > COOL > MASH > ADD > STIR > REST > SCALD > ADD > COOL > MELT > BEAT > COMBINE > BLEND > ADD > BEAT > ADD > BEAT > ADD > KNEAD > PROOF > BRUSH > BAKE
+portuguese,most complex,370939,pastry with the devil inside,93.4,RINSE > BOIL > SIMMER > PEEL > CUT > MASH > STIR > ADD > ROLL > REFRIGERATE > ADD > MIX > MARINATE > ADD > SAUTE > ADD > MIX > SIMMER > STIR > COOK > ADD > COOL > SPREAD > PRESS > FOLD > SEAL > FRY > DRAIN > SERVE
+portuguese,most complex,393689,portuguese turkey stuffing,93.9,BOIL > CUT > BREAK > ADD > MIX > REST > MASH > BLEND > BOIL > GRIND > MIX > SAUTE > ADD > COMBINE > MIX > ADD > SEASON > SAUTE > COOL > STUFF > BAKE > POUND
+portuguese,most complex,369873,rissis de camaro portuguese shrimp turnovers,100.0,WARM > STIR > SHAPE > REST > MELT > ADD > SAUTE > BOIL > STIR > COMBINE > STIR > SIMMER > STIR > WARM > REST > FRY > ROLL > CUT > FOLD > PRESS > REST > COOK > COAT > REST > SERVE
+scandinavian,simplest,136907,eggedosis,0.0,BEAT > ADD
+scandinavian,simplest,136460,dandelion green salad,0.0,TOSS > STIR
+scandinavian,simplest,424013,swedish polar bear cocktail,0.0,MIX > ADD
+scandinavian,simplest,68168,mustard dill sauce ii,0.0,MIX > ADD
+scandinavian,simplest,427604,swedish beet salad,0.0,MIX > STIR
+scandinavian,most complex,329824,kroppkakor swedish potato dumplings,92.3,RINSE > PEEL > CUT > COOK > DRAIN > MASH > WHIP > REST > FRY > ADD > COOK > ADD > DRAIN > ADD > MIX > ADD > KNEAD > CUT > SEAL > SHAPE > BOIL > ADD > COOK > SERVE
+scandinavian,most complex,467427,swedish meatballs in sour cream sauce over buttered egg noodles,92.8,WHISK > ADD > WHISK > ADD > MIX > ADD > ROLL > MELT > REST > BROWN > BOIL > STIR > MELT > ADD > SAUTE > SPRINKLE > COOK > STIR > ADD > WHISK > BOIL > COOK > DRAIN > ADD > TOSS > WHISK > SEASON > ADD > STIR > ARRANGE > GARNISH > SERVE
+scandinavian,most complex,118146,swedish roast chicken with spiced apple rice,93.4,BLANCH > DRAIN > RINSE > DRAIN > COMBINE > ADD > TOSS > ADD > RINSE > PAT_DRY > STUFF > TIE > COAT > SPRINKLE > ROAST > REST > ADD > BOIL > STIR > ADD > COMBINE > BOIL > COOK > FOLD > SEASON > COMBINE > SLICE > SERVE
+scandinavian,most complex,136480,karelian pasties karjalan piirakat,96.5,BOIL > ADD > SIMMER > ADD > BOIL > COOK > STIR > SIMMER > STIR > ADD > MIX > REST > MIX > SEASON > COOK > PUREE > COOL > ADD > MIX > SEASON > REST > MIX > ADD > MIX > ROLL > SPREAD > SEAL > BAKE > ADD > COAT > WARM > COOK > RINSE > MASH > SEASON > SLICE
+scandinavian,most complex,299837,the lost art of lefse making step by step,97.7,PEEL > DICE > COOK > DRAIN > STEAM > ADD > STIR > SIFT > MIX > REFRIGERATE > ROLL > BROWN > COOK > FOLD > COOL > MIX > COOL > REFRIGERATE > FREEZE > SPREAD > SPRINKLE > WARM
+south-american,simplest,121338,brazilian avocado shake,0.0,ADD > BLEND
+south-american,simplest,225281,south of the border beef marinade,0.0,BLEND > MIX
+south-american,simplest,307506,bread machine amaranth and orange bread,0.0,ADD > BLEND
+south-american,simplest,230067,chilean pesto pebre,0.0,BLEND > TOSS
+south-american,simplest,315810,cachaca fizz,0.0,TOP > GARNISH
+south-american,most complex,381027,vegan amaranth with spinach tomato mushroom sauce,95.4,COMBINE > BOIL > SIMMER > REST > COOK > CORE > RINSE > BOIL > COAT > PEEL > CHOP > ADD > SAUTE > ADD > COOK > DRAIN > CHOP > ADD > COOK > MASH > SERVE
+south-american,most complex,76648,matambre argentine stuffed flank steak,96.5,SEASON > SPRINKLE > TOP > ROLL > TIE > DRAIN > BROWN > REST > ADD > SAUTE > ADD > SAUTE > REST > DEGLAZE > ADD > BOIL > SIMMER > REST > BOIL > REDUCE > STIR > ADD > SEASON > CUT > SERVE
+south-american,most complex,456421,pastel de choclo beef casserole with corn batter topping,96.7,ADD > SAUTE > STIR > SAUTE > ADD > SAUTE > BREAK > SIMMER > SPRINKLE > STIR > SIMMER > REST > ADD > SEASON > MELT > ADD > COOK > STIR > REST > SPREAD > TOP > SPREAD > SPRINKLE > BAKE > TOP > ADD > STIR
+south-american,most complex,350763,ecuadorean ecuadorian tamales de navidad for christmas,97.7,ADD > COOK > STRAIN > ADD > SAUTE > ADD > MIX > ADD > COOK > REST > WHISK > COOK > COOL > ADD > KNEAD > ADD > KNEAD > ADD > KNEAD > FILL > FOLD > PRESS > FOLD > TIE > SEAL > STEAM > SERVE
+south-american,most complex,13950,empadinhas brazilian shrimp pies,100.0,SQUEEZE > ADD > REST > PEEL > TRIM > SAUTE > ADD > BOIL > SIMMER > STRAIN > CHOP > STIR > ADD > SEAL > ROLL > CUT > SEAL > BRUSH > BAKE > SERVE > COOK > BOIL > SIMMER > DRAIN > SHRED > SAUTE > ADD > BOIL > SIMMER > STIR
+spanish,simplest,15530,sangria punch,0.0,COMBINE > STIR
+spanish,simplest,369844,simple spanish green salad,0.0,WHISK > TOSS
+spanish,simplest,31987,garlic mayo ali oli,0.0,ADD > BLEND
+spanish,simplest,109245,honey almond spanish hot chocolate,1.2,WHISK > ADD > WHISK
+spanish,simplest,483719,morir sonando spanish orange shake,3.5,COOL > BLEND
+spanish,most complex,341907,al andalus paella,96.1,SEASON > ADD > BROWN > TOAST > CRUSH > ADD > SIMMER > STEEP > ADD > SIMMER > ADD > SIMMER > SAUTE > ADD > SAUTE > SPRINKLE > ARRANGE > BOIL > SIMMER > ARRANGE > ADD > COOK > SPRINKLE > REST > BOIL > ADD > SIMMER > ARRANGE > SERVE
+spanish,most complex,483598,paella mixta,96.7,ARRANGE > CORE > HALVE > GRATE > REST > ADD > SEASON > TOSS > REFRIGERATE > REST > ADD > COOK > STIR > REST > ADD > SEAR > STIR > REST > ADD > SEASON > COOK > STIR > ADD > STIR > COOK > ADD > COOK > ADD > STIR > ADD > STIR > ARRANGE > ADD > SIMMER > ARRANGE > BAKE > REST > SPRINKLE > SERVE
+spanish,most complex,464988,veggie rice paella vegan,99.5,BOIL > STEEP > SLICE > ADD > BROWN > REST > ADD > SEASON > COOK > ADD > STIR > WARM > DEGLAZE > STIR > REST > MELT > ADD > STIR > BOIL > COOK > FILL > TOP > BAKE > TOP > SERVE
+spanish,most complex,473738,arroz con pollo mccall s cooking school,99.9,RINSE > DRAIN > BROWN > COMBINE > SPRINKLE > COAT > REST > BROWN > RINSE > CUT > ADD > SAUTE > CRUSH > ADD > COOK > ADD > ARRANGE > BAKE > ADD > STIR > SPRINKLE > DRAIN > CUT > ARRANGE > BAKE > REST > SERVE
+spanish,most complex,234651,cannelloni with spinach raisins and pine nuts,100.0,RINSE > DRAIN > COOK > STIR > DRAIN > SQUEEZE > CHOP > ADD > COOK > ADD > COOK > STIR > SEASON > REST > MELT > WHISK > COOK > WHISK > ADD > BOIL > WHISK > SIMMER > WHISK > STIR > SEASON > STIR > REST > BOIL > STIR > SHAKE > BOIL > PAT_DRY > FILL > SHAPE > ROLL > CUT > FILL > STIR > SPREAD > SPRINKLE > BAKE > COOL > SERVE
+swiss,simplest,455092,swiss french salad dressing,0.0,BLEND > ADD
+swiss,simplest,457466,le chocolat suisse,3.5,MIX > SERVE
+swiss,simplest,456494,swiss white chocolate coffee,3.5,STIR > SERVE
+swiss,simplest,458277,chocolate mischief goddess heaven milkshakes of choice,3.5,BLEND > TOP
+swiss,simplest,130980,mimi s the comeback,3.5,ADD > FILL
+swiss,most complex,408728,swiss potato roesti cook s illustrated,85.2,FILL > DRAIN > SHAPE > SPRINKLE > TOSS > MELT > ADD > SPREAD > COOK > PRESS > COOK > PRESS > SHAKE > ADD > COOK > PRESS > COOL > CUT > SERVE
+swiss,most complex,127347,green bean gratinate with cherry tomatoes mozzarella and basil,92.3,ARRANGE > FILL > BOIL > COOK > DRAIN > SPRINKLE > TOSS > COOL > RINSE > SLICE > CUT > SLICE > TOSS > COAT > SPRINKLE > STEAM > DRIZZLE > SPRINKLE > TOSS > SPRINKLE > TOSS > SPREAD > SPRINKLE > CUT > SPRINKLE > BAKE > SERVE
+swiss,most complex,127357,my mother s chicken and potatoes with special touches,92.4,RINSE > PAT_DRY > TRIM > CUT > ROLL > CUT > BREAK > SPRINKLE > FRY > COOK > RINSE > SLICE > TOSS > CUT > DRIZZLE > FRY > CUT > FRY > TOSS > CUT > SPRINKLE > SPREAD > COOK > SHAKE > COOK > ADD > COOK > CARAMELIZE > SPRINKLE > SERVE
+swiss,most complex,455096,swiss alpine macaroni,97.2,FILL > BOIL > COOK > DRAIN > COOL > SLICE > ADD > COOK > DRAIN > REST > MELT > ADD > COOK > STIR > COOK > REST > LAYER > SEASON > SPRINKLE > DRIZZLE > CREAM > BAKE
+swiss,most complex,456225,swiss chard pie,100.0,RINSE > FILL > ADD > BLANCH > REST > DRAIN > SQUEEZE > CHOP > REST > ADD > COOK > STIR > ADD > COOK > STIR > BEAT > STIR > SEASON > BRUSH > FILL > FOLD > BRUSH > LAYER > BRUSH > STUFF > BRUSH > BAKE > SERVE > WARM
+tex-mex,simplest,308608,tex mex ketchup,0.0,COMBINE > STIR
+tex-mex,simplest,24301,fuego spice mix,0.0,COMBINE > MIX
+tex-mex,simplest,326269,easy tex mex tomato soup,0.0,SERVE > GARNISH
+tex-mex,simplest,250679,kalyn s chipotle ranch dressing,0.0,PUREE > ADD
+tex-mex,simplest,498959,tortilla salsa,0.0,ADD > MIX
+tex-mex,most complex,482354,roasted vegetable enchiladas,98.8,ROAST > REST > ADD > COOK > STIR > PEEL > CHOP > ADD > COOK > PUREE > DRIZZLE > SPRINKLE > ROAST > STIR > REDUCE > SPREAD > COAT > SPREAD > ROLL > SPREAD > FILL > BAKE > SERVE
+tex-mex,most complex,304062,smoky chipotle chicken chowder,100.0,RINSE > PAT_DRY > STUFF > SEAL > FOLD > COAT > ROAST > REDUCE > REST > COOK > DRAIN > ADD > COOK > ADD > BOIL > SIMMER > CHOP > REST > MIX > REST > CUT > FRY > DRAIN > REST > ADD > COOK > STIR > TOP
+tex-mex,most complex,97551,frozen beef and bean burritos oamc,100.0,SOAK > BOIL > COOK > REST > DRAIN > RINSE > BOIL > SIMMER > DRAIN > BROWN > COOK > BREAK > COOK > ADD > MASH > ADD > SEASON > STIR > WARM > TOP > FOLD > ROLL > WRAP > FREEZE > MICROWAVE
+tex-mex,most complex,344742,cilantro lime leftover turkey stew,100.0,FILL > SLICE > STRAIN > ADD > BOIL > COOL > SKIM > TOSS > CUT > REST > TOSS > DRAIN > SLICE > CHOP > BROWN > ADD > STIR > SQUEEZE > RINSE > ADD > BOIL > ADD > STIR > ADD > REST > SERVE > STIR > GARNISH > WARM > REST
+tex-mex,most complex,384676,tex mex beef pot roast with corn chipotle cilantro mashed potato,100.0,ROAST > SPRINKLE > BROWN > STIR > WHISK > ADD > STIR > BOIL > SIMMER > STIR > CUT > DRIZZLE > FOLD > BRUSH > BAKE > SQUEEZE > REST > COOL > CUT > REST > COOK > DRAIN > WHISK > MASH > ADD > STIR > SERVE > TOP
+thai,simplest,43732,thai curry paste,0.0,COMBINE > PUREE
+thai,simplest,82128,leanna s satay sauce,0.0,STIR > ADD
+thai,simplest,106499,crock pot thai chicken thighs,0.0,GARNISH > SERVE
+thai,simplest,217087,coconut milk lime ice cream,0.0,MIX > ADD
+thai,simplest,133926,red curry paste,3.5,SOAK > BLEND
+thai,most complex,178500,thai chicken with crispy shallots in yellow rice kao moke gai,93.4,COMBINE > MIX > SPRINKLE > COAT > REST > ADD > COOK > REST > WARM > SAUTE > PRESS > ADD > SAUTE > STIR > ADD > DEGLAZE > ADD > SAUTE > ADD > TOSS > ADD > BOIL > STIR > BOIL > ADD > COOK > SMOKE > SPRINKLE > SPREAD > REST > COMBINE > STIR > SPRINKLE > SERVE > REST > ARRANGE > GARNISH > SERVE
+thai,most complex,477613,thai fish en papilotte with lime garlic butter sauce,93.4,SERVE > CUT > SLICE > CUT > MIX > CUT > SPRINKLE > SHAPE > FOLD > SEAL > BAKE > CHOP > FRY > ADD > BOIL > COOK > STRAIN > ADD > WHISK > SEASON > SERVE > STIR_FRY > STIR > PLATE > SERVE
+thai,most complex,78324,mee krob thai crisp fried noodles,95.3,CRUSH > BREAK > REST > BREAK > FRY > DRAIN > DEEP_FRY > DRAIN > DRIZZLE > COOK > BREAK > SLICE > COMBINE > BOIL > STIR > REST > STIR_FRY > ADD > STIR_FRY > ADD > TOSS > SPRINKLE > SERVE
+thai,most complex,89570,tiger cries salad a spicy thai beef salad,97.7,MARINATE > MIX > CHAR > BROIL > REST > SLICE > MELT > MIX > ADD > TOSS > TOP > ADD > SERVE > SOAK > FILL > ADD > BOIL > REDUCE > COOK > STEAM > REST > TOAST
+thai,most complex,504437,thai noodles with prawns and broccoli stirfry,97.8,BOIL > COOK > RINSE > DRAIN > SPREAD > ADD > REDUCE > ADD > STIR > SIMMER > REST > ADD > SAUTE > ADD > FOLD > REST > ADD > SAUTE > ADD > TOSS > ADD > COOK > TOP > STIR_FRY > GARNISH
+vietnamese,simplest,108020,vietnamese coffee,0.0,STIR > ADD
+vietnamese,simplest,207628,saigon chicken cole slaw,1.2,TOSS > WHISK > TOSS
+vietnamese,simplest,316856,vietnamese egg roll dipping sauce cheap easy,3.5,ADD > SERVE
+vietnamese,simplest,420383,nuoc cham vietnamese dipping sauce,6.4,COMBINE > STIR > ADD > STIR
+vietnamese,simplest,317570,soy lime dipping sauce,9.5,POUND > ADD > STIR
+vietnamese,most complex,316201,spicy thai basil lime jumbo shrimp vietnamese salad,91.1,WHISK > ADD > BLEND > MARINATE > SQUEEZE > SEAL > SHAKE > REFRIGERATE > SOAK > COOK > DRAIN > RINSE > FRY > COOL > TOSS > ARRANGE > COOK > GRILL > SERVE > TOSS > SPRINKLE > DRIZZLE
+vietnamese,most complex,512306,pei wei asian diner caramel chicken,94.5,COMBINE > BOIL > SIMMER > STIR > ADD > STIR > ADD > REST > COMBINE > ADD > MARINATE > SEASON > BROWN > REST > SAUTE > ADD > ARRANGE > BOIL > BRAISE > COOK > REST > ADD > STIR > SERVE > TOP
+vietnamese,most complex,21421,bun ga nuong grilled chicken and vermicelli salad,95.0,MIX > REST > BOIL > ADD > STRAIN > MARINATE > GRILL > CUT > TOP > ARRANGE > SPRINKLE > SAUTE > REST > SLICE > MIX > ADD > REST > SEASON > GRILL > ARRANGE > SPRINKLE
+vietnamese,most complex,77936,vietnamese shrimp rolls with cashew dipping sauce,100.0,COMBINE > MIX > REFRIGERATE > COOK > RINSE > DRAIN > CHOP > SOAK > DRAIN > SOAK > SLICE > COOK > SEASON > REST > COOL > ADD > MIX > REST > FILL > ARRANGE > SPREAD > TOP > ROLL > FOLD > SLICE > SERVE > TOAST > CHOP > COMBINE > BOIL > STIR > ADD > MIX > ADD
+vietnamese,most complex,50983,pho by mean chef vietnamese beef rice noodle soup,100.0,ADD > BOIL > SKIM > CHAR > RINSE > CUT > TOSS > TOAST > TIE > ADD > TIE > SIMMER > SKIM > REST > SIMMER > REST > SOAK > ARRANGE > BOIL > ADD > COOK > DRAIN > WARM > BOIL > ARRANGE > SERVE

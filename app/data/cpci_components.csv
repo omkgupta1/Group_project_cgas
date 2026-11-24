@@ -1,0 +1,8 @@
+component,kept,reason
+n_actions,True,
+action_entropy,True,
+n_families,True,
+n_heat_stages,True,
+n_unique_actions,False,|r| = 0.94 with action_entropy
+n_family_switches,False,|r| = 0.92 with n_actions
+n_unique_bigrams,False,|r| = 0.98 with n_actions

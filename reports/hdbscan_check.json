@@ -1,0 +1,6 @@
+{
+ "n_clusters": 2,
+ "noise_share": 0.0347,
+ "ari_with_kmeans": -0.008439269594595893,
+ "n_points": 20000
+}

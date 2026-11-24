@@ -1,0 +1,123 @@
+# Maps Food.com tags to one unified cuisine label (and one course label).
+#
+# HOW A RECIPE GETS ITS CUISINE (see data_loading.assign_cuisine):
+#   1. Look at the recipe's tags and collect every cuisine label they map to.
+#   2. "Specific wins": if a label is listed in another present label's `overrides`,
+#      drop it. Example: a recipe tagged [american, tex-mex] -> tex-mex overrides american -> tex-mex.
+#   3. If exactly one label is left, that is the cuisine. If 0 or 2+ are left -> None.
+#
+# Decisions (agreed with Om, Phase 1):
+#   - Grouped labels: sub-regions are merged into their parent (cajun -> american, szechuan -> chinese).
+#   - Broad continent tags (north-american, european, asian, south-west-pacific, cuisine) are NEVER used.
+#   - tex-mex is its own cuisine and wins over american and mexican.
+#   - `overrides` only follows the Food.com tag hierarchy, measured from the data
+#     (e.g. 100% of moroccan recipes are also tagged african, 87% of caribbean also central-american).
+#   - Cuisines with fewer than `min_recipes_per_cuisine` (config.yaml) recipes stay in the data
+#     but are left out of the cross-cuisine analysis (Deliverable 3).
+
+cuisines:
+  american:
+    tags: [american, southern-united-states, southwestern-united-states, midwestern,
+           northeastern-united-states, pacific-northwest, californian, cajun, creole, soul,
+           amish-mennonite, pennsylvania-dutch]
+  tex-mex:
+    tags: [tex-mex]
+    overrides: [american, mexican]
+  mexican:
+    tags: [mexican, oaxacan, baja]
+  canadian:
+    tags: [canadian, ontario, quebec, british-columbian]
+  native-american:
+    tags: [native-american]
+  pacific-islands:
+    tags: [hawaiian, polynesian, micro-melanesia]
+    overrides: [american]          # Hawaii is a US state, so these are often also tagged american
+
+  italian:
+    tags: [italian]
+  french:
+    tags: [french]
+  greek:
+    tags: [greek]
+  spanish:
+    tags: [spanish]
+  portuguese:
+    tags: [portuguese]
+  german:
+    tags: [german]
+  austrian:
+    tags: [austrian]
+  swiss:
+    tags: [swiss]
+  dutch:
+    tags: [dutch]
+  belgian:
+    tags: [belgian]
+  british-irish:
+    tags: [english, scottish, irish, welsh]
+  scandinavian:
+    tags: [scandinavian, swedish, danish, norwegian, finnish, icelandic]
+  eastern-european:
+    tags: [polish, russian, hungarian, czech]
+
+  indian:
+    tags: [indian]
+  pakistani:
+    tags: [pakistani]
+  nepalese:
+    tags: [nepalese]
+  chinese:
+    tags: [chinese, szechuan, cantonese, hunan, beijing, mongolian]
+  japanese:
+    tags: [japanese]
+  korean:
+    tags: [korean]
+  thai:
+    tags: [thai]
+  vietnamese:
+    tags: [vietnamese]
+  other-southeast-asian:
+    tags: [indonesian, filipino, malaysian, cambodian, laotian]
+
+  middle-eastern:
+    # georgian is placed here because Food.com tags 100% of georgian recipes as middle-eastern
+    tags: [middle-eastern, lebanese, turkish, iranian-persian, iraqi, palestinian, saudi-arabian, georgian]
+  jewish:
+    tags: [jewish-ashkenazi, jewish-sephardi]
+    overrides: [middle-eastern]    # 100% of jewish-sephardi recipes are also tagged middle-eastern
+  moroccan:
+    tags: [moroccan]
+    overrides: [african]           # 100% of moroccan recipes are also tagged african
+  african:
+    tags: [african, south-african, egyptian, ethiopian, nigerian, libyan, sudanese,
+           angolan, congolese, somalian, namibian]
+
+  caribbean:
+    tags: [caribbean, cuban, puerto-rican]
+    overrides: [central-american]  # 87% of caribbean recipes are also tagged central-american
+  central-american:
+    tags: [central-american, costa-rican, guatemalan, honduran]
+  south-american:
+    tags: [south-american, brazilian, argentine, peruvian, chilean, colombian, venezuelan, ecuadorean]
+  australian-nz:
+    tags: [australian, new-zealand]
+
+
+# HOW A RECIPE GETS ITS COURSE (see data_loading.assign_course):
+#   Many recipes have 2+ course tags (e.g. [lunch, main-dish]). We walk down this list
+#   and take the FIRST course tag the recipe has. Dish types come before meal times
+#   (lunch, brunch), because "main-dish" says more about the food than "lunch" does.
+course_priority:
+  - desserts
+  - beverages
+  - breads
+  - soups-stews
+  - salads
+  - appetizers
+  - side-dishes
+  - condiments-etc
+  - breakfast
+  - main-dish
+  - snacks
+  - brunch
+  - lunch

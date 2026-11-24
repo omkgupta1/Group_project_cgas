@@ -1,0 +1,311 @@
+# Cooking-action lexicon: the definition of "what counts as a cooking action" in this project.
+#
+# Structure
+#   families : technique families (each action belongs to exactly one)
+#   actions  : CANONICAL_ACTION -> family + the words (verb forms / lemmas) that mean it
+#   phrases  : fixed multi-word expressions, matched first ("deep fry" -> DEEP_FRY)
+#   gapped   : two words with up to `max_gap` words between them ("bring the water to a boil" -> BOIL)
+#   ignore   : expressions that LOOK like actions but are not ("reduce heat", "brown sugar")
+#   stoplist : frequent verbs that are deliberately NOT cooking actions
+#
+# Built in Phase 2: a seed list from the project brief, then expanded with the verb survey
+# (scripts/02a_verb_survey.py -> reports/verb_survey.csv, top 500 words of 20,000 recipes).
+#
+# Main design decisions
+#   * Handling / moving food (place, put, pour, transfer, remove, cover, flip, spoon, scoop) is NOT a
+#     technique: it says where food goes, not how it is cooked. Including it would make
+#     "PLACE -> POUR" the most common pattern and hide the real techniques.
+#   * Two families were added to the 8 in the brief, because many frequent actions fit none of them:
+#       ASSEMBLE   (spread, layer, fill, stuff, roll, shape, coat, brush, wrap)
+#       HEAT_OTHER (cook, microwave, melt, warm: heat whose type is not stated)
+#   * SEAR is in HEAT_FAT: on Food.com it is almost always done in an oiled pan.
+#   * TEMPER is kept in HEAT_FAT (Indian tadka) but is ambiguous: in baking it means tempering eggs/chocolate.
+#   * SETUP actions (preheat, heat, grease, line) are extracted but can be excluded from analysis
+#     (config.yaml -> analysis.exclude_families).
+
+families:
+  PREP: cutting, cleaning and breaking down ingredients
+  COMBINE: mixing ingredients together
+  ASSEMBLE: shaping, filling, layering and coating
+  HEAT_DRY: dry heat (oven, grill, flame)
+  HEAT_WET: heat in water, steam or liquid
+  HEAT_FAT: heat in fat or oil in a pan
+  HEAT_OTHER: heating where the method is not stated
+  COLD_REST: chilling, soaking, resting, fermenting
+  FINISH: final touches and serving
+  SETUP: preparing the oven, pan or dish
+
+actions:
+  # ---------------------------------------------------------------- PREP
+  CHOP:      {family: PREP, words: [chop]}
+  DICE:      {family: PREP, words: [dice, cube, cub]}          # spaCy lemma of "cubed" is "cub"
+  MINCE:     {family: PREP, words: [mince]}
+  SLICE:     {family: PREP, words: [slice, carve, chiffonade]}
+  CUT:       {family: PREP, words: [cut, snip, split]}
+  JULIENNE:  {family: PREP, words: [julienne]}
+  PEEL:      {family: PREP, words: [peel, pare]}
+  GRATE:     {family: PREP, words: [grate]}
+  ZEST:      {family: PREP, words: [zest]}
+  SHRED:     {family: PREP, words: [shred, flake]}
+  CRUSH:     {family: PREP, words: [crush, smash]}
+  CRUMBLE:   {family: PREP, words: [crumble]}
+  GRIND:     {family: PREP, words: [grind, mill]}
+  MASH:      {family: PREP, words: [mash]}
+  TRIM:      {family: PREP, words: [trim, fillet, debone, devein]}
+  CORE:      {family: PREP, words: [core, pit, hull, stem]}
+  SEED:      {family: PREP, words: [seed, deseed]}
+  HALVE:     {family: PREP, words: [halve]}
+  QUARTER:   {family: PREP, words: [quarter]}
+  TEAR:      {family: PREP, words: [tear]}
+  BREAK:     {family: PREP, words: [break, crack]}
+  RINSE:     {family: PREP, words: [rinse, wash, scrub]}
+  DRAIN:     {family: PREP, words: [drain]}
+  STRAIN:    {family: PREP, words: [strain, sieve]}
+  SIFT:      {family: PREP, words: [sift]}
+  SQUEEZE:   {family: PREP, words: [squeeze, juice]}
+  POUND:     {family: PREP, words: [pound, flatten, tenderize, tenderise]}
+  SCORE:     {family: PREP, words: [score]}
+  PRICK:     {family: PREP, words: [prick, pierce, poke]}
+  SKIM:      {family: PREP, words: [skim]}
+  PAT_DRY:   {family: PREP, words: []}                          # only via the phrase "pat dry"
+
+  # ---------------------------------------------------------------- COMBINE
+  ADD:       {family: COMBINE, words: [add]}
+  MIX:       {family: COMBINE, words: [mix, incorporate]}
+  STIR:      {family: COMBINE, words: [stir]}
+  WHISK:     {family: COMBINE, words: [whisk]}
+  BEAT:      {family: COMBINE, words: [beat]}
+  WHIP:      {family: COMBINE, words: [whip]}
+  FOLD:      {family: COMBINE, words: [fold]}
+  COMBINE:   {family: COMBINE, words: [combine]}
+  TOSS:      {family: COMBINE, words: [toss]}
+  KNEAD:     {family: COMBINE, words: [knead]}
+  BLEND:     {family: COMBINE, words: [blend, process, pulse, liquefy, liquify]}
+  PUREE:     {family: COMBINE, words: [puree, purée]}
+  CREAM:     {family: COMBINE, words: [cream]}
+  DISSOLVE:  {family: COMBINE, words: [dissolve]}
+  SEASON:    {family: COMBINE, words: [season]}
+  SHAKE:     {family: COMBINE, words: [shake]}
+  MUDDLE:    {family: COMBINE, words: [muddle]}
+  EMULSIFY:  {family: COMBINE, words: [emulsify]}
+  CUT_IN:    {family: COMBINE, words: []}                       # only via the phrase "cut in" (butter into flour)
+
+  # ---------------------------------------------------------------- ASSEMBLE
+  SPREAD:    {family: ASSEMBLE, words: [spread, smear]}
+  LAYER:     {family: ASSEMBLE, words: [layer, stack]}
+  FILL:      {family: ASSEMBLE, words: [fill]}
+  STUFF:     {family: ASSEMBLE, words: [stuff]}
+  ROLL:      {family: ASSEMBLE, words: [roll]}
+  SHAPE:     {family: ASSEMBLE, words: [shape, form, twist, stretch]}
+  PRESS:     {family: ASSEMBLE, words: [press, pack]}
+  WRAP:      {family: ASSEMBLE, words: [wrap]}
+  COAT:      {family: ASSEMBLE, words: [coat, dredge, dip, rub, bread]}
+  BRUSH:     {family: ASSEMBLE, words: [brush, baste]}
+  ARRANGE:   {family: ASSEMBLE, words: [arrange]}
+  SEAL:      {family: ASSEMBLE, words: [seal, crimp, pinch]}
+  SKEWER:    {family: ASSEMBLE, words: [skewer, thread]}
+  TIE:       {family: ASSEMBLE, words: [tie, truss]}
+  PIPE:      {family: ASSEMBLE, words: [pipe]}
+
+  # ---------------------------------------------------------------- HEAT_DRY
+  BAKE:      {family: HEAT_DRY, words: [bake]}
+  ROAST:     {family: HEAT_DRY, words: [roast]}
+  GRILL:     {family: HEAT_DRY, words: [grill, barbecue, barbeque, bbq]}
+  BROIL:     {family: HEAT_DRY, words: [broil]}
+  TOAST:     {family: HEAT_DRY, words: [toast]}
+  CHAR:      {family: HEAT_DRY, words: [char, blacken]}
+  SMOKE:     {family: HEAT_DRY, words: [smoke]}
+  DEHYDRATE: {family: HEAT_DRY, words: [dehydrate]}
+
+  # ---------------------------------------------------------------- HEAT_WET
+  BOIL:      {family: HEAT_WET, words: [boil]}
+  SIMMER:    {family: HEAT_WET, words: [simmer]}
+  STEAM:     {family: HEAT_WET, words: [steam]}
+  POACH:     {family: HEAT_WET, words: [poach]}
+  BLANCH:    {family: HEAT_WET, words: [blanch]}
+  BRAISE:    {family: HEAT_WET, words: [braise]}
+  STEW:      {family: HEAT_WET, words: [stew]}
+  PARBOIL:   {family: HEAT_WET, words: [parboil]}
+  REDUCE:    {family: HEAT_WET, words: [reduce]}
+  SCALD:     {family: HEAT_WET, words: [scald]}
+  DEGLAZE:   {family: HEAT_WET, words: [deglaze]}
+  PRESSURE_COOK: {family: HEAT_WET, words: []}                  # only via phrases
+
+  # ---------------------------------------------------------------- HEAT_FAT
+  FRY:       {family: HEAT_FAT, words: [fry]}
+  SAUTE:     {family: HEAT_FAT, words: [saute, sauté, saut, sautee, sautée]}   # spaCy lemma of "sauté" is "saut"
+  DEEP_FRY:  {family: HEAT_FAT, words: []}
+  STIR_FRY:  {family: HEAT_FAT, words: []}
+  PAN_FRY:   {family: HEAT_FAT, words: []}
+  SHALLOW_FRY: {family: HEAT_FAT, words: []}
+  SEAR:      {family: HEAT_FAT, words: [sear]}
+  BROWN:     {family: HEAT_FAT, words: [brown]}
+  CARAMELIZE: {family: HEAT_FAT, words: [caramelize, caramelise]}
+  SWEAT:     {family: HEAT_FAT, words: [sweat]}
+  TEMPER:    {family: HEAT_FAT, words: [temper]}
+  SCRAMBLE:  {family: HEAT_FAT, words: [scramble]}
+  RENDER:    {family: HEAT_FAT, words: [render]}
+
+  # ---------------------------------------------------------------- HEAT_OTHER
+  COOK:      {family: HEAT_OTHER, words: [cook]}
+  MICROWAVE: {family: HEAT_OTHER, words: [microwave, nuke]}
+  MELT:      {family: HEAT_OTHER, words: [melt]}
+  WARM:      {family: HEAT_OTHER, words: [warm, reheat]}
+  SLOW_COOK: {family: HEAT_OTHER, words: []}                    # only via phrases
+
+  # ---------------------------------------------------------------- COLD_REST
+  MARINATE:  {family: COLD_REST, words: [marinate, marinade]}
+  CHILL:     {family: COLD_REST, words: [chill]}
+  REFRIGERATE: {family: COLD_REST, words: [refrigerate]}
+  FREEZE:    {family: COLD_REST, words: [freeze]}
+  SOAK:      {family: COLD_REST, words: [soak]}
+  REST:      {family: COLD_REST, words: [rest]}
+  COOL:      {family: COLD_REST, words: [cool]}
+  PROOF:     {family: COLD_REST, words: [proof]}
+  FERMENT:   {family: COLD_REST, words: [ferment]}
+  THAW:      {family: COLD_REST, words: [thaw, defrost]}
+  STEEP:     {family: COLD_REST, words: [steep, infuse, brew]}
+  BRINE:     {family: COLD_REST, words: [brine]}
+
+  # ---------------------------------------------------------------- FINISH
+  SERVE:     {family: FINISH, words: [serve]}
+  GARNISH:   {family: FINISH, words: [garnish]}
+  SPRINKLE:  {family: FINISH, words: [sprinkle, scatter]}
+  DRIZZLE:   {family: FINISH, words: [drizzle]}
+  TOP:       {family: FINISH, words: [top, dot]}
+  DUST:      {family: FINISH, words: [dust]}
+  GLAZE:     {family: FINISH, words: [glaze]}
+  FROST:     {family: FINISH, words: [frost]}
+  DECORATE:  {family: FINISH, words: [decorate]}
+  PLATE:     {family: FINISH, words: [plate]}
+
+  # ---------------------------------------------------------------- SETUP
+  PREHEAT:   {family: SETUP, words: [preheat]}
+  HEAT:      {family: SETUP, words: [heat]}
+  GREASE:    {family: SETUP, words: [grease, spray]}
+  LINE:      {family: SETUP, words: [line]}
+
+# Fixed multi-word phrases (matched on lowercase text before single words).
+phrases:
+  deep fry: DEEP_FRY
+  deep-fry: DEEP_FRY
+  deep fat fry: DEEP_FRY
+  stir fry: STIR_FRY
+  stir-fry: STIR_FRY
+  pan fry: PAN_FRY
+  pan-fry: PAN_FRY
+  shallow fry: SHALLOW_FRY
+  shallow-fry: SHALLOW_FRY
+  pressure cook: PRESSURE_COOK
+  pressure-cook: PRESSURE_COOK
+  slow cook: SLOW_COOK
+  slow-cook: SLOW_COOK
+  heat through: WARM
+  # "cut in" alone would also match "cut in half", so only the butter/fat forms are listed
+  cut in the butter: CUT_IN
+  cut in butter: CUT_IN
+  cut in the cold butter: CUT_IN
+  cut in cold butter: CUT_IN
+  cut in the shortening: CUT_IN
+  cut in shortening: CUT_IN
+  cut in the margarine: CUT_IN
+  cut in margarine: CUT_IN
+  pre-heat: PREHEAT
+  pre heat: PREHEAT
+
+# "first ... last" with at most `max_gap` words in between, inside one chunk.
+gapped_max_gap: 8    # "bring a large pot of salted water to a boil" needs 8
+gapped:
+  - {first: bring, last: boil, action: BOIL}
+  - {first: bring, last: simmer, action: SIMMER}
+  - {first: return, last: boil, action: BOIL}
+  - {first: set, last: aside, action: REST}
+  - {first: put, last: aside, action: REST}
+  - {first: pat, last: dry, action: PAT_DRY}
+  - {first: let, last: cool, action: COOL}
+  - {first: let, last: stand, action: REST}
+  - {first: let, last: sit, action: REST}
+  - {first: let, last: rest, action: REST}
+  - {first: let, last: set, action: REST}
+  - {first: let, last: rise, action: PROOF}
+  - {first: let, last: marinate, action: MARINATE}
+  - {first: let, last: chill, action: CHILL}
+  - {first: let, last: soak, action: SOAK}
+  - {first: let, last: steep, action: STEEP}
+  - {first: allow, last: cool, action: COOL}
+  - {first: allow, last: stand, action: REST}
+  - {first: allow, last: sit, action: REST}
+  - {first: allow, last: rest, action: REST}
+  - {first: allow, last: set, action: REST}
+  - {first: allow, last: rise, action: PROOF}
+  - {first: allow, last: marinate, action: MARINATE}
+  - {first: let, last: boil, action: BOIL}
+  - {first: let, last: simmer, action: SIMMER}
+  - {first: let, last: cook, action: COOK}
+  - {first: let, last: steam, action: STEAM}
+  - {first: leave, last: rest, action: REST}
+  - {first: leave, last: cool, action: COOL}
+  - {first: leave, last: stand, action: REST}
+  - {first: leave, last: soak, action: SOAK}
+  - {first: leave, last: marinate, action: MARINATE}
+
+# Look like actions but are not: these words are "used up" and produce no action.
+ignore:
+  - reduce heat
+  - reduce the heat
+  - reduce to low
+  - reduce to medium
+  - lower heat
+  - lower the heat
+  - turn heat
+  - turn the heat
+  - turn down the heat
+  - increase heat
+  - increase the heat
+  - brown sugar
+  - brown rice
+  - brown bag
+  - cream cheese
+  - sour cream
+  - whipped cream
+  - ice cream
+  - heavy cream
+  - whipping cream
+  - top round
+  - line of
+  - cool whip
+  - salt and pepper
+  # equipment and ingredient names that contain a cooking verb
+  - baking soda
+  - baking powder
+  - baking dish
+  - baking sheet
+  - baking sheets
+  - baking pan
+  - baking tray
+  - baking paper
+  - baking mix
+  - frying pan
+  - roasting pan
+  - roasting tin
+  - mixing bowl
+  - serving dish
+  - serving bowl
+  - serving plate
+  - serving platter
+  - cooking spray
+  - cooking liquid
+  - cooking oil
+  - cooking time
+  - grill pan
+  - broiler pan
+  - double boiler
+
+# Frequent verbs that are deliberately NOT cooking actions (for documentation and the survey review).
+stoplist: [be, have, make, use, let, need, keep, try, enjoy, do, get, go, take, give, place, put,
+           transfer, remove, return, pour, cover, uncover, turn, flip, set, check, repeat, continue,
+           allow, follow, store, prepare, measure, bring, lift, move, open, close, insert, wipe, clean,
+           discard, reserve, save, wait, watch, see, look, spoon, scoop, ladle, drop, divide, lay,
+           invert, scrape, adjust, taste, leave, start, begin, finish, remain, come, thicken, soften,
+           dry, absorb, desire, like, want, double, eat, hold, pull, push, tuck, unroll, unwrap,
+           sterilize, distribute, mound, pile, dump, fluff, swirl, punch, separate, assemble, dress]
