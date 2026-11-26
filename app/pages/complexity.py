@@ -6,9 +6,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 import app_data as data
+import style
 from cookproc.plotting import CATEGORICAL
 
-st.title("Cooking Process Complexity (CPCI)")
+style.page_header("Process complexity", "Cooking Process Complexity",
+                  "The Cooking Process Complexity Index (CPCI) scores how demanding a recipe's process is, from 0 to 100.")
 components = data.table("cpci_components")
 kept = components.loc[components["kept"], "component"].tolist()
 st.caption(f"CPCI = mean of the standardized components {', '.join(kept)} (1st-99th percentile clipped), "

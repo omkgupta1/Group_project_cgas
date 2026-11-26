@@ -3,11 +3,12 @@
 import streamlit as st
 
 import app_data as data
+import style
 from cookproc.patterns import contains_pattern
 
-st.title("Pattern Explorer")
-st.caption("Frequent sequential patterns mined with PrefixSpan. A pattern matches a recipe if its actions occur "
-           "in that order (other actions may come in between). Support = share of recipes that contain it.")
+style.page_header("Preparation patterns", "Pattern Explorer",
+                  "Frequent sequential patterns mined with PrefixSpan. A pattern matches a recipe if its actions "
+                  "occur in that order (other actions may come in between). Support = share of recipes that contain it.")
 
 support = data.parquet("pattern_support")
 c1, c2, c3, c4 = st.columns([2, 2, 2, 2])

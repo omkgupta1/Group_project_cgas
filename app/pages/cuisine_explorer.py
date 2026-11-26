@@ -4,9 +4,12 @@ import plotly.graph_objects as go
 import streamlit as st
 
 import app_data as data
+import style
 from cookproc.plotting import FAMILY_COLORS, FAMILY_ORDER, OTHER_GRAY
 
-st.title("Cuisine Explorer")
+style.page_header("Cross-cuisine analysis", "Cuisine Explorer",
+                  "What makes one cuisine's cooking process different: its characteristic techniques, "
+                  "typical action sequences and how its techniques flow into each other.")
 cuisine = st.selectbox("Cuisine", data.cuisines(), index=data.cuisines().index("indian"))
 
 top = data.table("cuisine_top_techniques")

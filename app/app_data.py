@@ -9,6 +9,7 @@ import streamlit as st
 
 from cookproc.extract_actions import ActionExtractor, load_lexicon
 from cookproc.plotting import FAMILY_COLORS, FAMILY_ORDER
+from style import arrow, chip
 
 APP_DIR = Path(__file__).resolve().parent
 DATA = APP_DIR / "data"
@@ -50,7 +51,7 @@ def lexicon() -> dict:
     return load_lexicon(LEXICON_PATH)
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner="Warming up the kitchen: loading the spaCy language model...")
 def extractor() -> ActionExtractor:
     """The spaCy-based extractor is loaded once and shared by all pages."""
     return ActionExtractor(LEXICON_PATH, method="spacy_rules")
@@ -65,16 +66,17 @@ def family_of(action: str) -> str:
 
 
 def flow_html(sequence: list[str]) -> str:
-    """Action sequence as coloured chips joined by arrows (colour = technique family)."""
-    chips = []
-    for action in sequence:
-        color = FAMILY_COLORS[family_of(action)]
-        chips.append(f"<span style='background:{color};color:white;padding:2px 8px;border-radius:10px;"
-                     f"font-size:0.85em;font-weight:600;white-space:nowrap'>{action}</span>")
-    return "<div style='line-height:2.2'>" + " → ".join(chips) + "</div>" if chips else "<i>no actions found</i>"
+    """Action sequence as coloured chips joined by arrows (colour = technique family).
+    The chips pop in one after another; the delay is capped so long recipes do not take ages."""
+    parts = []
+    for i, action in enumerate(sequence):
+        delay = min(i, 30) * 0.05
+        if i > 0:
+            parts.append(arrow(delay))
+        parts.append(chip(action, FAMILY_COLORS[family_of(action)], delay))
+    return f"<div class='flow'>{''.join(parts)}</div>" if parts else "<i>no actions found</i>"
 
 
 def family_legend_html() -> str:
-    items = [f"<span style='display:inline-block;width:10px;height:10px;background:{FAMILY_COLORS[f]};"
-             f"border-radius:2px;margin:0 4px 0 10px'></span>{f}" for f in FAMILY_ORDER]
-    return "<div style='font-size:0.8em;color:#52514e'>" + "".join(items) + "</div>"
+    items = [f"<span><i style='background:{FAMILY_COLORS[f]}'></i>{f}</span>" for f in FAMILY_ORDER]
+    return f"<div class='legend'>{''.join(items)}</div>"

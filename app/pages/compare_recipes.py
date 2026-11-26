@@ -7,8 +7,10 @@ import streamlit as st
 from rapidfuzz.distance import Levenshtein
 
 import app_data as data
+import style
 
-st.title("Compare Recipes")
+style.page_header("Preparation fingerprints", "Compare Recipes",
+                  "Pick two recipes and see how similar their cooking processes are, action by action.")
 recipes = data.recipes()
 X = data.fingerprints()
 

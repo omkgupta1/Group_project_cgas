@@ -5,9 +5,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 import app_data as data
+import style
 from cookproc.plotting import CATEGORICAL, DIVERGING, FAMILY_ORDER
 
-st.title("Compare Cuisines")
+style.page_header("Cross-cuisine analysis", "Compare Cuisines",
+                  "Put two to four cuisines side by side and compare how they cook, not what they cook with.")
 chosen = st.multiselect("Pick 2-4 cuisines", data.cuisines(), default=["chinese", "indian", "italian", "mexican"],
                         max_selections=4)
 if len(chosen) < 2:
