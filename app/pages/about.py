@@ -7,7 +7,7 @@ import app_data as data
 st.title("About this project")
 st.markdown("""
 **Computational Discovery of Cooking Techniques and Recipe Preparation Patterns**
-Om Kumar Gupta (2023362), B.Tech CSE, IIIT Delhi.
+Om Kumar Gupta (2023362) and Divyansh Singh(2023207), B.Tech, IIIT Delhi.
 
 Most recipe analysis looks at *ingredients*. This project looks at the *process*: which cooking actions a recipe
 asks for, and in which order. Every recipe is turned into an action sequence such as
